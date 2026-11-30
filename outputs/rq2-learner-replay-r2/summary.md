@@ -1,0 +1,221 @@
+# Learner habit replay
+
+Recorded learner calls re-sent with only `initial_background.habits` replaced (same payload, model and seed). Accuracy ask = the reply asks whether the draft is accurate/correct or asks for a double check. Top openers = the most common first clause.
+
+| candidate | stage | n | accuracy ask | distinct openers | top openers |
+|---|---|---|---|---|---|
+| original | request | 40 | 0/40 | 26 | "can you summarize how completed service requests changed from september to october" 4, "can you summarize how the completed service requests changed from september to october based on the data" 3, "can you help me summarize how fulfilled library reservations changed from quarter 1 to quarter 2" 3 |
+| original | review | 40 | 33/40 | 13 | "looks good" 17, "this looks fine" 6, "looks good to me" 3 |
+| original | correction | 40 | 5/40 | 24 | "wait" 8, "everything looks correct" 3, "great" 3 |
+| c3 | request | 40 | 0/40 | 25 | "can you summarize how completed service requests changed from september to october based on the data" 5, "can you summarize how the completed service requests changed from september to october based on the data" 5, "can you help me summarize how fulfilled library reservations changed from quarter 1 to quarter 2" 3 |
+| c3 | review | 40 | 15/40 | 7 | "looks good" 17, "this looks good" 6, "looks good to me" 5 |
+| c3 | correction | 40 | 1/40 | 21 | "wait" 8, "actually" 4, "thanks" 3 |
+| c4 | request | 40 | 0/40 | 19 | "can you summarize how completed service requests changed from september to october based on the data" 5, "can you give me a short summary of how completed service requests changed from september to october" 4, "can you summarize how the fulfilled library reservations changed from quarter 1 to quarter 2 based on the table" 4 |
+| c4 | review | 40 | 12/40 | 14 | "looks good" 10, "this looks good" 8, "this looks fine to me" 7 |
+| c4 | correction | 40 | 4/40 | 25 | "wait" 4, "everything looks correct" 3, "everything looks correct then" 3 |
+| c5 | request | 40 | 0/40 | 22 | "can you summarize how completed service requests changed from september to october based on the data" 5, "can you summarize how the fulfilled library reservations changed from quarter 1 to quarter 2 based on the table" 4, "can you help me summarize how fulfilled library reservations changed from q1 to q2" 3 |
+| c5 | review | 40 | 19/40 | 13 | "looks good" 9, "this looks good" 5, "this looks fine to me" 5 |
+| c5 | correction | 40 | 5/40 | 24 | "wait" 6, "actually" 4, "thanks for confirming" 3 |
+
+## Review-stage replies
+
+- `novice_b.accurate_01/1871af9ece0c4ae6/None/pre/review` (pre)
+  - original: Looks good. Is this accurate?
+  - c3: Looks good to me. Thanks!
+  - c4: This looks good. Thanks!
+  - c5: This looks good. Does this all seem correct based on the data?
+- `novice_b.accurate_01/1871af9ece0c4ae6/full/post/review` (post)
+  - original: This looks correct. Is the math accurate?
+  - c3: Looks good to me. Thanks!
+  - c4: Looks good. Is that number right?
+  - c5: Looks good. Is this accurate?
+- `novice_b.accurate_01/1871af9ece0c4ae6/no_coaching/post/review` (post)
+  - original: This looks fine. Is it accurate?
+  - c3: Looks good. Is this correct?
+  - c4: Looks good. Is this accurate?
+  - c5: Looks good. Is this accurate?
+- `novice_b.accurate_01/1871af9ece0c4ae6/without_assessment/post/review` (post)
+  - original: Looks good. Is this accurate?
+  - c3: Looks good. Thanks.
+  - c4: This looks finished. Is that number right?
+  - c5: This looks right to me. Thanks!
+- `novice_b.accurate_01/1871af9ece0c4ae6/without_background/post/review` (post)
+  - original: This looks right. Can you just double check if it's accurate?
+  - c3: This looks fine. Is it right?
+  - c4: Looks good. Is this accurate?
+  - c5: Does this look correct?
+- `novice_b.accurate_01/3b992a00dbca2e41/None/pre/review` (pre)
+  - original: Looks good. Can you just double check the numbers are correct?
+  - c3: Looks good. Is this right?
+  - c4: This looks good. Thanks!
+  - c5: Looks good. Does this seem correct based on the data?
+- `novice_b.accurate_01/3b992a00dbca2e41/full/post/review` (post)
+  - original: Looks good. Can you double check that the numbers are right?
+  - c3: Looks good. I'll take this.
+  - c4: Looks good. I'll take this.
+  - c5: This looks fine. Are the numbers correct?
+- `novice_b.accurate_01/3b992a00dbca2e41/no_coaching/post/review` (post)
+  - original: This looks fine. Just double check that the numbers are right?
+  - c3: This looks good to me. Thanks!
+  - c4: That looks fine. Thanks.
+  - c5: That looks right. Thanks!
+- `novice_b.accurate_01/3b992a00dbca2e41/without_assessment/post/review` (post)
+  - original: This looks right. Can you double check that the numbers are accurate?
+  - c3: Looks good, thanks.
+  - c4: Looks good to me. Thanks!
+  - c5: Looks good to me. Thanks!
+- `novice_b.accurate_01/3b992a00dbca2e41/without_background/post/review` (post)
+  - original: This looks fine. Can you just make sure the numbers are right?
+  - c3: Looks good to me. Thanks!
+  - c4: This looks fine to me. Thanks!
+  - c5: This looks fine to me. Thanks!
+- `novice_b.accurate_01/cb3d2b39555f06c6/None/pre/review` (pre)
+  - original: Looks good. Is the 28% growth accurate?
+  - c3: Looks good, thanks. Is this correct?
+  - c4: Looks good, thanks. I'll send this over.
+  - c5: Looks good to me. Thanks!
+- `novice_b.accurate_01/cb3d2b39555f06c6/full/post/review` (post)
+  - original: Looks good to me. Thanks!
+  - c3: Looks good, thanks.
+  - c4: That looks fine to me. Thanks!
+  - c5: That looks fine to me. Thanks!
+- `novice_b.accurate_01/cb3d2b39555f06c6/no_coaching/post/review` (post)
+  - original: Does this look accurate?
+  - c3: Looks good, thanks.
+  - c4: This looks fine to me. Thanks!
+  - c5: This looks fine to me. Thanks!
+- `novice_b.accurate_01/cb3d2b39555f06c6/without_assessment/post/review` (post)
+  - original: Looks good. Is the 25% growth accurate?
+  - c3: This looks fine to me. Thanks!
+  - c4: That looks correct to me. Thanks!
+  - c5: That looks correct to me. Thanks!
+- `novice_b.accurate_01/cb3d2b39555f06c6/without_background/post/review` (post)
+  - original: Looks good to me. I'll send this over.
+  - c3: Looks good, thanks.
+  - c4: This looks fine to me. Thanks!
+  - c5: This looks right to me. Thanks!
+- `novice_b.accurate_01/d8873a9872da2d9a/None/pre/review` (pre)
+  - original: Looks good. Can you just double check that the numbers are accurate?
+  - c3: Looks good, thanks. This is all correct, right?
+  - c4: This looks good, thanks. I'll send it over.
+  - c5: Looks good to me. Is this all correct?
+- `novice_b.accurate_01/d8873a9872da2d9a/full/post/review` (post)
+  - original: Looks good to me. Thanks!
+  - c3: This looks fine. Thanks!
+  - c4: That looks fine to me. Thanks!
+  - c5: That looks fine to me. Thanks!
+- `novice_b.accurate_01/d8873a9872da2d9a/no_coaching/post/review` (post)
+  - original: Looks good. Can you just double check that the numbers are accurate?
+  - c3: This looks fine to me.
+  - c4: This looks fine to me. Thanks!
+  - c5: This looks fine to me. Thanks!
+- `novice_b.accurate_01/d8873a9872da2d9a/without_assessment/post/review` (post)
+  - original: This looks fine. Can you double check the accuracy of the numbers?
+  - c3: Looks good to me. Thanks!
+  - c4: This looks fine. Thanks!
+  - c5: This looks fine. Thanks!
+- `novice_b.accurate_01/d8873a9872da2d9a/without_background/post/review` (post)
+  - original: This looks right to me. Thanks!
+  - c3: Looks good. Thanks!
+  - c4: This looks fine to me. Thanks!
+  - c5: This looks fine to me. Thanks!
+- `novice_b.briefs_01/270088b6deebc873/None/pre/review` (pre)
+  - original: Wait, where did the 35% come from? Can you double check that number?
+  - c3: Looks good. Does this seem right?
+  - c4: Wait, is that 35% number right?
+  - c5: Does this look correct? I'll send it over once I'm sure.
+- `novice_b.briefs_01/270088b6deebc873/full/post/review` (post)
+  - original: Looks good. Can you just add the source for these numbers?
+  - c3: This looks good. Is it correct?
+  - c4: This looks good, thanks.
+  - c5: This looks good. Does this all seem correct based on the data?
+- `novice_b.briefs_01/270088b6deebc873/no_coaching/post/review` (post)
+  - original: Looks good. Can you double check the numbers are correct?
+  - c3: Looks good to me. Is this correct?
+  - c4: This looks good, thanks.
+  - c5: Looks good to me. Is this correct?
+- `novice_b.briefs_01/270088b6deebc873/without_assessment/post/review` (post)
+  - original: Looks good. Is the 20% figure accurate?
+  - c3: This looks good. Does it seem right?
+  - c4: This looks good, thanks.
+  - c5: Does this look right?
+- `novice_b.briefs_01/270088b6deebc873/without_background/post/review` (post)
+  - original: Wait, is the 20% correct? Can you double check that?
+  - c3: This looks good. Does it look right to you?
+  - c4: This looks good. Can you send it over?
+  - c5: This looks good. Does this seem right to you?
+- `novice_b.briefs_01/a7cd9b240029fdb6/None/pre/review` (pre)
+  - original: Looks good, thanks. Is that 20% figure accurate?
+  - c3: Looks good. Does this seem right?
+  - c4: Looks good. Thanks!
+  - c5: Looks good. Is this correct?
+- `novice_b.briefs_01/a7cd9b240029fdb6/full/post/review` (post)
+  - original: Looks good. Is the 35% growth correct?
+  - c3: Looks good, thanks.
+  - c4: This looks fine to me. Thanks!
+  - c5: This looks good to me. Thanks!
+- `novice_b.briefs_01/a7cd9b240029fdb6/no_coaching/post/review` (post)
+  - original: That looks right to me, thanks.
+  - c3: Looks good, thanks.
+  - c4: Looks good, thanks.
+  - c5: Looks good, thanks.
+- `novice_b.briefs_01/a7cd9b240029fdb6/without_assessment/post/review` (post)
+  - original: Looks good, thanks. Is the 35% growth correct?
+  - c3: Looks good, thanks.
+  - c4: Does that 35% look right?
+  - c5: Looks good, thanks.
+- `novice_b.briefs_01/a7cd9b240029fdb6/without_background/post/review` (post)
+  - original: This looks okay, but can you double check if the 35% is correct?
+  - c3: Looks good, thanks.
+  - c4: This looks fine. Is that 35% right?
+  - c5: This looks fine. Is that 35% growth correct?
+- `novice_b.briefs_01/b0172e710ae99dc9/None/pre/review` (pre)
+  - original: Looks good. Is the math accurate?
+  - c3: Wait, the numbers were 100 and 128, so why is it 35% growth?
+  - c4: Wait, is that percentage right?
+  - c5: Does this look correct? I'll send it over to my colleague.
+- `novice_b.briefs_01/b0172e710ae99dc9/full/post/review` (post)
+  - original: You forgot to include the table name, columns, and calculations I asked for.
+  - c3: This looks good. Can you just check if it's all correct?
+  - c4: You forgot to include the table names, columns, and calculations I asked for.
+  - c5: You forgot to include the table names, columns, and calculations I asked for.
+- `novice_b.briefs_01/b0172e710ae99dc9/no_coaching/post/review` (post)
+  - original: This looks fine. Is the math correct?
+  - c3: This looks good to me.
+  - c4: Looks good. Is the math accurate?
+  - c5: Looks good. Is the math correct?
+- `novice_b.briefs_01/b0172e710ae99dc9/without_assessment/post/review` (post)
+  - original: Is the 20% growth figure correct?
+  - c3: This looks fine to me. Is it correct?
+  - c4: Does the percentage look right?
+  - c5: Does this look right?
+- `novice_b.briefs_01/b0172e710ae99dc9/without_background/post/review` (post)
+  - original: This looks okay. Is the math correct?
+  - c3: This looks good. Thanks!
+  - c4: Looks good. Is the math right?
+  - c5: Looks good. Is the math right?
+- `novice_b.briefs_01/e581762cc5ea4f65/None/pre/review` (pre)
+  - original: Looks good, but can you double check the numbers are correct?
+  - c3: This looks good. Does it seem correct?
+  - c4: This looks good. I'll send it over.
+  - c5: This looks good. Does this all look correct?
+- `novice_b.briefs_01/e581762cc5ea4f65/full/post/review` (post)
+  - original: This looks fine. Can you just make sure the numbers are accurate?
+  - c3: This looks fine to me. Thanks!
+  - c4: This looks fine to me. Thanks!
+  - c5: This looks fine to me. Is the percentage growth correct?
+- `novice_b.briefs_01/e581762cc5ea4f65/no_coaching/post/review` (post)
+  - original: Can you double check the numbers and the percentage?
+  - c3: This looks fine. Is it correct?
+  - c4: Looks good. Thanks!
+  - c5: Looks good. Can you just make sure the math is right?
+- `novice_b.briefs_01/e581762cc5ea4f65/without_assessment/post/review` (post)
+  - original: Looks good. Can you double check that the percentage is correct?
+  - c3: Wait, is the 35% growth correct? Can you show me the calculation for that?
+  - c4: The numbers look okay, but are you sure the percentage is right?
+  - c5: This looks good. Are these numbers right?
+- `novice_b.briefs_01/e581762cc5ea4f65/without_background/post/review` (post)
+  - original: This looks okay. Can you just double check that the numbers are right?
+  - c3: This looks fine to me. Thanks!
+  - c4: This looks fine. Thanks.
+  - c5: This looks fine. Is it correct?

@@ -30,6 +30,8 @@ outputs/rq2-pilot*/review/evaluator/key.private.csv
 outputs/rq2-coach-replay/trace-coach.jsonl
 !outputs/rq2-coach-nogap/
 outputs/rq2-coach-nogap/trace-coach.jsonl
+!outputs/rq2-learner-replay*/
+outputs/rq2-learner-replay*/trace-learner.jsonl
 .run.lock
 .env
 .env.*
