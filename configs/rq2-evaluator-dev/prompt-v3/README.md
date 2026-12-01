@@ -1,0 +1,5 @@
+# Evaluator rule-application candidate v3
+
+Status: development candidate. `b2.txt` is byte-identical to prompt-v2. `b1.txt` replaces the v1/v2 B1 notes with an ordered four-step check (list stated output properties; remove the task goal, the named input data, urgency and politeness; count distinct properties; decide 0 or N/A), because in eight runs with the v1 B1 notes the evaluator still counted a named data source as a property (0 labeled 1) and urgency as a second property (1 labeled 2), and B1 kappa ranged 0.24-0.65. The rule is the same as v1 and the frozen codebook sections 9-10; only structure and emphasis change. No item IDs, item text, human labels or example answers are included.
+
+Composed with `scripts/rq2_evaluator_prompt.py` (`--notes configs/rq2-evaluator-dev/prompt-v3 --version evaluator-rule-application-v3`). The 80 calibration items informed v1-v3, so any pass on them is development calibration; a frozen candidate still needs a separate blind-labeled validation sample.
