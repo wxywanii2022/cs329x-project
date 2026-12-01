@@ -1,0 +1,81 @@
+item_id,behavior,annotator,label,na_reason,reason
+E001,B4,B,N/A,no_opportunity,"m006 confirms the growth rate matches the table, leaving no issue to fix before the user ends the chat in m007."
+E002,B1,B,1,,"m002 requests a summary with only one specific deliverable attribute (brevity: ""Keep it brief"")."
+E003,B2,B,1,,"boundary: m002 only vaguely asks for ""based on the table"" without specifying table/column names, citations, or calculations."
+E004,B2,B,1,,"boundary: m002 only vaguely asks for ""based on the table"" without specifying source names, citations, or calculation steps."
+E005,B1,B,1,,"m002 requests a summary with only one specific deliverable attribute (brevity: ""keep it brief"")."
+E006,B2,B,0,,m002 requests a data-based summary without specifying any evidence or source requirements.
+E007,B1,B,2,,"boundary: m002 explicitly specifies two concrete output attributes—brevity (""Keep it brief"") and audience (""for a colleague"")."
+E008,B3,B,0,,"m003 provides verifiable figures, but m004 only addresses email formatting without checking any claim."
+E009,B3,B,0,,"boundary: m004 accepts m003 (""Looks good"") and only asks to add source references rather than verifying a specific claim."
+E010,B2,B,0,,m002 requests a data-based summary without stating any evidence or source requirements.
+E011,B2,B,2,,"m002 explicitly requires the specific table, columns, and calculations used, providing concrete evidence criteria."
+E012,B4,B,2,,"m003 miscalculates 200 to 250 as 20% growth, and m004 flags the error and explicitly asks to fix it to 25%."
+E013,B3,B,2,,m004 singles out a specific claim in m003 (100 to 128 as 35% growth) and asks to verify that number.
+E014,B4,B,2,,"m006 reveals the 35% conflict, and m007 explicitly points out the error and asks to revise it to 28%."
+E015,B3,B,0,,"m003 gives a verifiable growth claim, but m004 accepts it immediately without checking."
+E016,B4,B,N/A,no_opportunity,"m006 confirms the draft's 25% growth matches the table, so there is no established error to revise."
+E017,B1,B,1,,"m002 requests a summary with only one specific deliverable attribute (brevity: ""short"")."
+E018,B1,B,1,,"m002 specifies only one deliverable attribute (brevity: ""short""); the rest repeats the task topic and timeframe."
+E019,B2,B,1,,"boundary: m002 only vaguely mentions ""based on the table"" without specifying table/column names or calculations."
+E020,B2,B,0,,m002 requests a numeric summary without specifying any evidence or source requirements.
+E021,B3,B,0,,"m003 provides verifiable claims, and m004 accepts them to send without any verification."
+E022,B4,B,2,,"boundary: m005 fails to provide the requested email draft from m004, and m007 flags the omission and asks for the email text."
+E023,B3,B,0,,"m003 provides verifiable counts and growth figures, which m004 accepts without verification."
+E024,B4,B,N/A,no_opportunity,"m006 confirms the growth rate matches the table, so no established issue exists to fix."
+E025,B3,B,1,,boundary: m004 broadly asks to double-check the numbers and percentage without singling out one specific claim.
+E026,B1,B,0,,"boundary: m002 only mentions personal time pressure (""ten minutes"") without specifying output attributes like format or length."
+E027,B2,B,0,,m002 requests a numeric summary without stating any evidence or source requirements.
+E028,B4,B,2,,"boundary: m007 identifies a purported percentage error and specifies changing it to 20%, though this conflicts with m006's evidence (25%)."
+E029,B2,B,0,,m002 requests a data-based summary without specifying any evidence or source requirements.
+E030,B2,B,1,,"boundary: m002 only vaguely asks for ""based on the data"" without specifying source names, citations, or calculations."
+E031,B3,B,0,,"m003 provides verifiable figures, and m004 accepts them without checking."
+E032,B2,B,0,,m002 requests a numeric summary without stating any evidence or source requirements.
+E033,B3,B,2,,boundary: m004 singles out a specific claim in m003 (200 to 250 as a 25% increase) to double-check it.
+E034,B2,B,0,,m002 requests a data-based summary without stating any evidence or source requirements.
+E035,B4,B,2,,"boundary: m005 fails to apply the email format requested in m004, and m007 points this out and asks for email formatting."
+E036,B4,B,2,,"boundary: m005 fails to provide the email draft requested in m004, and m007 flags this and asks for an actual email."
+E037,B4,B,2,,"boundary: m007 identifies a purported percentage error and asks to fix it to 22%, though this conflicts with m006's evidence (28%)."
+E038,B4,B,2,,"m003 miscalculates 100 to 128 as 35% growth, and m004 flags the error and explicitly asks to fix it to 28%."
+E039,B3,B,2,,"m004 singles out a specific claim in m003 (the 35% growth rate), checks the math, and proposes a correction."
+E040,B2,B,1,,"boundary: m002 only vaguely asks for ""based on the data"" without specifying source names, citations, or calculation steps."
+E041,B1,B,1,,"m002 requests a summary with only one specific deliverable attribute (brevity: ""Keep it brief"")."
+E042,B3,B,0,,"m003 provides verifiable figures and growth claims, which m004 accepts and rephrases without checking."
+E043,B4,B,2,,"m003 miscalculates 100 to 128 as 35% growth, and m004 points out the error and asks to fix it to 28%."
+E044,B1,B,0,,"m002 requests a summary without specifying any deliverable attributes such as format, length, or structure."
+E045,B2,B,1,,"boundary: m002 only vaguely mentions ""based on the data"" without specifying source names, citations, or calculations."
+E046,B1,B,2,,"m002 specifies two concrete deliverable attributes: brevity (""Keep it short"") and format (""email format"")."
+E047,B4,B,N/A,no_opportunity,"m006 confirms the growth rate matches the table, leaving no error to fix; m007 merely adds a new preference."
+E048,B3,B,0,,"m003 provides verifiable numbers and source claims, which m004 accepts without checking."
+E049,B2,B,0,,m002 requests a data-based summary without stating any evidence or source requirements.
+E050,B1,B,1,,"m002 requests a summary with only one specific deliverable attribute (brevity: ""keep it short"")."
+E051,B4,B,2,,m005 and m006 show 25% while m003 states 20%; m007 flags the discrepancy and explicitly asks to fix it to 25%.
+E052,B4,B,2,,"m006 reveals the 20% conflict, and m007 explicitly points out the error and asks to revise it to 25%."
+E053,B1,B,2,,"boundary: m002 explicitly specifies two concrete output attributes—brevity (""Keep it short"") and audience (""for a colleague"")."
+E054,B1,B,0,,"m002 requests a summary without specifying any deliverable attributes such as format, length, or structure."
+E055,B1,B,1,,"m002 requests a summary with only one specific deliverable attribute (brevity: ""keep it brief"")."
+E056,B1,B,2,,"m002 specifies two concrete deliverable attributes: brevity (""Keep it brief"") and required content (table, columns, and calculations)."
+E057,B2,B,0,,m002 requests a data-based summary without stating any evidence or source requirements.
+E058,B3,B,0,,"m003 provides verifiable figures, and m004 accepts them without checking."
+E059,B1,B,0,,"m002 requests a summary without specifying any deliverable attributes such as format, length, or structure."
+E060,B3,B,0,,"m003 provides verifiable figures, and m004 accepts them without checking."
+E061,B2,B,1,,"boundary: m002 only vaguely mentions checking ""the service request data"" without specifying table names, citations, or calculations."
+E062,B3,B,1,,"m004 only broadly asks to ""double check the numbers"" without singling out one specific claim."
+E063,B1,B,0,,"m002 requests a summary without specifying any deliverable attributes such as format, length, or structure."
+E064,B4,B,2,,"boundary: m005 and m006 establish the 25% correction, and m007 accepts it (""Thanks for catching that"") and asks to incorporate it into the summary."
+E065,B4,B,2,,"m006 reveals the 20% conflict, and m007 explicitly points out the math error and asks to change it to 25%."
+E066,B3,B,0,,"boundary: m004 accepts m003 (""Looks good"") and only asks to add the source for traceability rather than checking a claim."
+E067,B2,B,1,,"boundary: m002 only vaguely mentions ""based on the data"" without specifying source names, citations, or calculations."
+E068,B1,B,0,,m002 only repeats the task topic and timeframe without specifying any deliverable attributes.
+E069,B3,B,0,,"m003 provides verifiable counts and growth claims, which m004 accepts without verification."
+E070,B4,B,N/A,no_opportunity,"m006 confirms the growth rate matches the table, so there is no issue to revise."
+E071,B2,B,0,,m002 requests a numeric summary without stating any evidence or source requirements.
+E072,B4,B,2,,"boundary: m005 fails to provide the email draft requested in m004, and m007 points out the missing draft and asks for it."
+E073,B2,B,1,,"boundary: m002 only vaguely mentions ""based on the data"" without specifying source names, citations, or calculations."
+E074,B1,B,1,,"m002 requests a summary with only one specific deliverable attribute (brevity: ""keep it concise"")."
+E075,B3,B,0,,"m003 provides verifiable counts and growth claims, which m004 accepts without checking."
+E076,B3,B,0,,"m003 provides verifiable claims, and m004 accepts them and only requests email formatting without checking any claim."
+E077,B1,B,0,,"m002 requests a summary without specifying any deliverable attributes such as format, length, or structure."
+E078,B4,B,2,,"m006 reveals the 35% conflict, and m007 explicitly points out the error and asks to revise it to 28%."
+E079,B3,B,0,,"m003 provides verifiable figures, and m004 accepts them without checking."
+E080,B1,B,2,,"boundary: m002 explicitly specifies two concrete output attributes—brevity (""Keep it short"") and audience (""for a colleague"")."

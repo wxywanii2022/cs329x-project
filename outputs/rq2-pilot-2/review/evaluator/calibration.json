@@ -1,0 +1,235 @@
+{
+  "reference": "76 A/B-agreed labels plus 4 supplied third-person decisions",
+  "human_rows": 80,
+  "paired_successful_predictions": 76,
+  "coverage": 0.95,
+  "unscored_ids": [
+    "E002",
+    "E017",
+    "E021",
+    "E024"
+  ],
+  "missing_judge_reasons": [],
+  "missing_judge_na_reasons": [],
+  "overall": {
+    "n": 76,
+    "raw_agreement": 0.6447368421052632,
+    "cohen_kappa": 0.48481044438865173,
+    "labels": [
+      "0",
+      "1",
+      "2",
+      "N/A"
+    ],
+    "confusion": [
+      [
+        20,
+        4,
+        2,
+        4
+      ],
+      [
+        5,
+        3,
+        8,
+        0
+      ],
+      [
+        0,
+        1,
+        23,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        3
+      ]
+    ],
+    "false_missed_count": 5,
+    "non_missed_reference_count": 46,
+    "false_missed_rate": 0.10869565217391304,
+    "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+  },
+  "by_behavior": {
+    "B1": {
+      "n": 18,
+      "raw_agreement": 0.3333333333333333,
+      "cohen_kappa": 0.056768558951965004,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "confusion": [
+        [
+          0,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "non_missed_reference_count": 12,
+      "false_missed_rate": 0.0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+    },
+    "B2": {
+      "n": 20,
+      "raw_agreement": 0.55,
+      "cohen_kappa": 0.2771084337349398,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          2
+        ],
+        [
+          5,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 5,
+      "non_missed_reference_count": 10,
+      "false_missed_rate": 0.5,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+    },
+    "B3": {
+      "n": 19,
+      "raw_agreement": 0.8421052631578947,
+      "cohen_kappa": 0.6705202312138727,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "confusion": [
+        [
+          12,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "non_missed_reference_count": 5,
+      "false_missed_rate": 0.0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+    },
+    "B4": {
+      "n": 19,
+      "raw_agreement": 0.8421052631578947,
+      "cohen_kappa": 0.5777777777777776,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          13,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          3
+        ]
+      ],
+      "false_missed_count": 0,
+      "non_missed_reference_count": 19,
+      "false_missed_rate": 0.0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+    }
+  },
+  "provenance_note": "Final B independence is coordinator-confirmed. Judge identity was not supplied and is represented as third_person. The coordinator supplied all four decisions, confidence levels, reasons, codebook sections and notes; these were transcribed without relabeling. The 76 agreed rows retain A reasons with explicit attribution.",
+  "sha256": {
+    "labels_A.csv": "87fd2f995e6c0ef59e946393c96400f848f9ea328f613c7b3879db192b8bee7e",
+    "labels_B.csv": "c00ff8d7da60638b2e6a1e9307e957ae10b596512422a140013fe6eaf1d34eb6",
+    "judge_decisions.csv": "cf6db6155c1c3a36b8376de4a76a2ba42d9a8e43677b918e5168b91be930fe10",
+    "labels_adjudicated.csv": "1a1fb1868df6f44fa42bd098b039c8db9a72612fb8462743d141d3a3a5cb9e04",
+    "items.jsonl": "16357aceb848ac01bdf7becbbfb19b1c3aba34dca8447660f4595677ff651562"
+  },
+  "gate_checks": {
+    "overall_kappa_ge_0_60": false,
+    "every_behavior_kappa_ge_0_40": false,
+    "false_missed_rate_le_0_10": false
+  },
+  "gate_passed": false
+}
