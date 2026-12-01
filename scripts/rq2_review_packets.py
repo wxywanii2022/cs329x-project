@@ -1,8 +1,8 @@
 """Build the two human review packets for an RQ2 pilot (gates in docs/rq2-preregistration-draft.md).
 
-    python3 scripts/rq2_review_packets.py outputs/rq2-pilot-2 [--per-profile 4] [--per-behavior 20]
+    python3 scripts/rq2_review_packets.py outputs/rq2-pilot-2 --output /tmp/pilot2-review-new
 
-Writes <runs>/review/:
+Writes a new review directory (default <runs>/review/; refuses an existing directory):
 - fidelity/<profile>.md and fidelity/ratings_template.csv: uncoached pre-task transcripts
   (the block's shared pre-task, before any coaching) with the profile, for the
   profile-fidelity gate. Each reviewer fills a copy of the template independently.
@@ -14,6 +14,8 @@ Writes <runs>/review/:
 - evaluator/key.private.csv: the unblinding key and the model labels. Do not share it
   with annotators. It is needed afterwards to compare labels with the evaluator.
 Selection is seeded and uses no labels, so it cannot favor easy or agreeing cases.
+Calibration labels come from accepted decision-point journal calls, not the parent
+record's all-or-nothing score file. Failed/unattempted calls remain unscored.
 """
 
 import argparse
@@ -28,31 +30,37 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from adaptive_tutor.evaluation import evaluator_payload  # noqa: E402
+from rq2_evaluator_calibration import load_evaluator_outcomes, decision_outcome  # noqa: E402
 
 BEHAVIORS = ("B1", "B2", "B3", "B4")
 QUESTIONS = ("errors_match_gaps", "competence_possible", "not_compliant_or_formulaic")
 
 
 def records(runs: Path):
-    """Every scored task record with its unblinding context."""
+    """Every task record, with accepted per-behavior outcomes and unblinding context."""
+    outcome_cache = {}
     for block_path in sorted(runs.glob("shards/*/blocks/*/block.json")):
         shard = block_path.parents[2]
         block = json.loads(block_path.read_text(encoding="utf-8"))
+        if shard not in outcome_cache:
+            outcome_cache[shard] = load_evaluator_outcomes(shard)
         packets = [("pre", None, block.get("pre_packet"))]
         packets += [("post", c, b.get("packet")) for c, b in sorted(block["branches"].items())]
         for phase, condition, blind_id in packets:
             if not blind_id:
                 continue
             packet = json.loads((shard / "blinded" / f"{blind_id}.json").read_text(encoding="utf-8"))
-            score_path = shard / "scores" / f"{blind_id}.json"
-            score = json.loads(score_path.read_text(encoding="utf-8")) if score_path.exists() else {}
-            labels = {x["behavior_id"]: x["label"] for x in score.get("items", [])}
+            outcomes = {b: decision_outcome(outcome_cache[shard], blind_id, b) for b in BEHAVIORS}
+            labels = {b: value["annotation"]["label"] for b, value in outcomes.items()
+                      if value["status"] == "complete"}
+            statuses = {b: value["status"] for b, value in outcomes.items()}
             assessment = {}
             if phase == "pre" and (block_path.parent / "assessment.json").exists():
                 items = json.loads((block_path.parent / "assessment.json").read_text(encoding="utf-8"))["items"]
                 assessment = {x["behavior_id"]: x["label"] for x in items}
             yield {"shard": shard.name, "block": block, "block_dir": block_path.parent, "phase": phase,
-                   "condition": condition, "packet": packet, "evaluator": labels, "assessor": assessment}
+                   "condition": condition, "packet": packet, "evaluator": labels,
+                   "evaluator_status": statuses, "assessor": assessment}
 
 
 def label_text(value):
@@ -140,7 +148,8 @@ def evaluator_sample(runs, out, per_behavior, rng):
                     "blind_record_id": r["packet"]["blind_record_id"], "block_id": block["block_id"],
                     "profile_id": block["profile_id"], "reporting_group": block["reporting_group"],
                     "pair_id": block["pair_id"], "phase": r["phase"], "condition": r["condition"] or "",
-                    "evaluator_label": label_text(r["evaluator"].get(behavior)) if r["evaluator"] else "unscored",
+                    "evaluator_label": label_text(r["evaluator"][behavior]) if behavior in r["evaluator"] else "unscored",
+                    "evaluator_status": r["evaluator_status"][behavior],
                     "assessor_label": label_text(r["assessor"].get(behavior)) if r["assessor"] else ""})
         template.append({"item_id": item_id, "behavior": behavior, "annotator": "", "label": "", "na_reason": "",
                          "reason": ""})
@@ -161,8 +170,12 @@ def main():
     parser.add_argument("--per-profile", type=int, default=4)
     parser.add_argument("--per-behavior", type=int, default=20)
     parser.add_argument("--seed", type=int, default=329)
+    parser.add_argument("--output", type=Path, help="New directory; existing packets are never overwritten")
     args = parser.parse_args()
-    out = args.runs / "review"
+    out = args.output or args.runs / "review"
+    if out.exists():
+        parser.error("Output already exists; use --output with a new directory")
+    out.mkdir(parents=True, exist_ok=False)
     n = fidelity(args.runs, out, args.per_profile, random.Random(args.seed))
     strata = evaluator_sample(args.runs, out, args.per_behavior, random.Random(args.seed + 1))
     print(f"fidelity: {n} transcripts; evaluator: {sum(strata.values())} items -> {out}")

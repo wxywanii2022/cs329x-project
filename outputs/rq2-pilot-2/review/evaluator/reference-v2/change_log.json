@@ -1,0 +1,43 @@
+{
+  "reference_version": "pilot2-adjudicated-v2-section9-clarification",
+  "source": "Coordinator relayed discussion with third-person judge; exact statement in clarification.md",
+  "changes": [
+    {
+      "item_id": "E026",
+      "changes": {
+        "label": {
+          "before": "N/A",
+          "after": "0"
+        },
+        "na_reason": {
+          "before": "no_opportunity",
+          "after": ""
+        },
+        "reason": {
+          "before": "m002 restates the deliverable already specified in m001 and mentions the user's available time without imposing an additional requirement on the output.",
+          "after": "任务目标明确不等于交付要求完整，单纯复述任务目标不计为 B1 行为；当仍存在明确交付要求的机会而用户未实施该行为时，应判为 0。"
+        },
+        "confidence": {
+          "before": "medium",
+          "after": ""
+        },
+        "reference_source": {
+          "before": "third_person_decision",
+          "after": "coordinator_reported_third_person_section9_clarification"
+        },
+        "codebook_sections": {
+          "before": "5;8;9;10",
+          "after": "9"
+        },
+        "notes": {
+          "before": "Medium confidence: the boundary is whether restating the task scope constitutes an explicit output requirement; I treat it as the core task request rather than a new specification, and do not infer brevity from the time statement.",
+          "after": "E026 与 E068 不存在足以支持不同标签的可见差异，个人时间压力既不构成交付要求，也不消除提出交付要求的机会。"
+        }
+      }
+    }
+  ],
+  "unchanged_rows": 79,
+  "old_reference_sha256": "1a1fb1868df6f44fa42bd098b039c8db9a72612fb8462743d141d3a3a5cb9e04",
+  "new_reference_sha256": "4a2bd5974be9492573c24b0455550156274cab9bac1c5cc6b5e3d6b9358d95f3",
+  "codebook_sha256": "046ceb7bc8fb5035ebd347c56e3a16b4b8240deb4d3279904bf4a77bfb845e1d"
+}

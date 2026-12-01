@@ -1,0 +1,378 @@
+{
+  "analysis_version": "decision-point-journal-v1",
+  "total_items": 80,
+  "coverage": {
+    "valid": 78,
+    "total": 80,
+    "fraction": 0.975
+  },
+  "overall": {
+    "n": 78,
+    "raw_agreement": 0.6410256410256411,
+    "cohen_kappa": 0.48393194706994336,
+    "labels": [
+      "0",
+      "1",
+      "2",
+      "N/A"
+    ],
+    "confusion": [
+      [
+        20,
+        4,
+        2,
+        4
+      ],
+      [
+        5,
+        4,
+        9,
+        0
+      ],
+      [
+        0,
+        1,
+        23,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        3
+      ]
+    ],
+    "false_missed_count": 5,
+    "non_missed_reference_count": 48,
+    "false_missed_rate": 0.10416666666666667,
+    "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+  },
+  "by_behavior": {
+    "B1": {
+      "n": 20,
+      "raw_agreement": 0.35,
+      "cohen_kappa": 0.07801418439716311,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "confusion": [
+        [
+          0,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "non_missed_reference_count": 14,
+      "false_missed_rate": 0.0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+    },
+    "B2": {
+      "n": 20,
+      "raw_agreement": 0.55,
+      "cohen_kappa": 0.2771084337349398,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          2
+        ],
+        [
+          5,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 5,
+      "non_missed_reference_count": 10,
+      "false_missed_rate": 0.5,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+    },
+    "B3": {
+      "n": 19,
+      "raw_agreement": 0.8421052631578947,
+      "cohen_kappa": 0.6705202312138727,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "confusion": [
+        [
+          12,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "non_missed_reference_count": 5,
+      "false_missed_rate": 0.0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+    },
+    "B4": {
+      "n": 19,
+      "raw_agreement": 0.8421052631578947,
+      "cohen_kappa": 0.5777777777777776,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          13,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          3
+        ]
+      ],
+      "false_missed_count": 0,
+      "non_missed_reference_count": 19,
+      "false_missed_rate": 0.0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+    }
+  },
+  "statuses": {
+    "complete": [
+      "E001",
+      "E002",
+      "E003",
+      "E004",
+      "E005",
+      "E006",
+      "E007",
+      "E008",
+      "E009",
+      "E010",
+      "E011",
+      "E012",
+      "E013",
+      "E014",
+      "E015",
+      "E016",
+      "E017",
+      "E018",
+      "E019",
+      "E020",
+      "E022",
+      "E023",
+      "E025",
+      "E026",
+      "E027",
+      "E028",
+      "E029",
+      "E030",
+      "E031",
+      "E032",
+      "E033",
+      "E034",
+      "E035",
+      "E036",
+      "E037",
+      "E038",
+      "E039",
+      "E040",
+      "E041",
+      "E042",
+      "E043",
+      "E044",
+      "E045",
+      "E046",
+      "E047",
+      "E048",
+      "E049",
+      "E050",
+      "E051",
+      "E052",
+      "E053",
+      "E054",
+      "E055",
+      "E056",
+      "E057",
+      "E058",
+      "E059",
+      "E060",
+      "E061",
+      "E062",
+      "E063",
+      "E064",
+      "E065",
+      "E066",
+      "E067",
+      "E068",
+      "E069",
+      "E070",
+      "E071",
+      "E072",
+      "E073",
+      "E074",
+      "E075",
+      "E076",
+      "E077",
+      "E078",
+      "E079",
+      "E080"
+    ],
+    "failed": [],
+    "not_attempted": [
+      "E021",
+      "E024"
+    ],
+    "attempted_no_terminal": []
+  },
+  "recovered_accepted_items": [
+    "E002",
+    "E017"
+  ],
+  "gate_checks": {
+    "overall_kappa_ge_0_60": false,
+    "every_behavior_kappa_ge_0_40": false,
+    "false_missed_rate_le_0_10": false
+  },
+  "gate_passed": false,
+  "source_sha256": {
+    "outputs/rq2-pilot-2/review/evaluator/labels_adjudicated.csv": "1a1fb1868df6f44fa42bd098b039c8db9a72612fb8462743d141d3a3a5cb9e04",
+    "outputs/rq2-pilot-2/review/evaluator/key.private.csv": "6193a29175798bfd58d21e40b0c8f7010234ce070e42c0f487d9599f0a1355b7",
+    "outputs/rq2-pilot-2/review/evaluator/items.jsonl": "16357aceb848ac01bdf7becbbfb19b1c3aba34dca8447660f4595677ff651562",
+    "outputs/rq2-pilot-2/shards/novice_a.accurate_01/events.jsonl": "fd3994dc02bded5863500ba535ffba2656697d418a3447c1eab81ee1947af7e4",
+    "outputs/rq2-pilot-2/shards/intermediate_a.accurate_01/events.jsonl": "8b2a966244561f63481b2f6130eeb1e6a14d5cb1a8e1c8d56f75a92831e8bb1a",
+    "outputs/rq2-pilot-2/shards/novice_b.accurate_01/events.jsonl": "c0bdaad6a2bc959a4341293f159b9ed3a1979502a0cc6c89110e2eded5e96889",
+    "outputs/rq2-pilot-2/shards/expert_b.accurate_01/events.jsonl": "24105d7942be9439ab7ebb463c823c2fb567a765d50ebeb286e0088003146d73",
+    "outputs/rq2-pilot-2/shards/novice_b.briefs_01/events.jsonl": "fd618696dc31f8452abaf7e9ab0c460ae1d604d14fa8ed77ddf02a0f18511216",
+    "outputs/rq2-pilot-2/shards/intermediate_b.briefs_01/events.jsonl": "e7e432136a85ceebf1edaba2cb159d9c0e0e0c6353f475fadd3787cac41a0bf5",
+    "outputs/rq2-pilot-2/shards/expert_a.accurate_01/events.jsonl": "55465c060bd74a694c9eb3e04c2bc65d7ff3f1452ea78a091770e65d993a9114",
+    "outputs/rq2-pilot-2/shards/expert_a.briefs_01/events.jsonl": "67c597d9b4b33e6db64e726314b809767d185706d29aac386b92c2ccf87875e6",
+    "outputs/rq2-pilot-2/shards/expert_b.briefs_01/events.jsonl": "bc33ce7aecf96f8996f820804f54557d05a520b6b6ab9ce4d2c2f8ac9b400127",
+    "outputs/rq2-pilot-2/shards/intermediate_a.briefs_01/events.jsonl": "ed594ca7ed2974317da028f16f14dfc9da48bb1c8ed5757b4aa4f78a38d31788",
+    "outputs/rq2-pilot-2/shards/novice_a.briefs_01/events.jsonl": "22fc07fd5d91855326002c0a4d121902fb46d58551a0741f6f56a9f1266aecee",
+    "outputs/rq2-pilot-2/shards/intermediate_b.accurate_01/events.jsonl": "5a85969730dc24da3c06dd1b9e54093c294023c9ba1112f8e048402a64a20a49"
+  },
+  "collector_sha256": "010b1e3843bedff2d2a750fb47825281142cf28d745e4b1fdb110adb430a3e17",
+  "interpretation": "Corrected measurement unit, not new predictions: accepted decision-point calls are retained even if a later behavior fails. Historical task scores, references and legacy report remain unchanged. Never-attempted and failed outputs are not N/A.",
+  "legacy_comparison": {
+    "valid": 76,
+    "overall": {
+      "n": 76,
+      "raw_agreement": 0.6447368421052632,
+      "cohen_kappa": 0.48481044438865173,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "confusion": [
+        [
+          20,
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          8,
+          0
+        ],
+        [
+          0,
+          1,
+          23,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          3
+        ]
+      ],
+      "false_missed_count": 5,
+      "non_missed_reference_count": 46,
+      "false_missed_rate": 0.10869565217391304,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}"
+    },
+    "source_sha256": "eea0a72866587d4f2b6b5e68bb359f6991b869193156cc9a04e81797f3f30409"
+  }
+}
