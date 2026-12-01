@@ -24,16 +24,16 @@ REQUEST_KEYS = {"protocol_version", "role", "session_id", "system_prompt", "prom
                 "payload", "sample_seed", "model", "limits"}
 
 
-def candidate_prompt(behavior):
+def candidate_prompt(behavior, notes_dir=NOTES, version=VERSION):
     require(behavior in BEHAVIORS, "Unknown behavior")
     base = rubric_prompt("v0.2", CONTRACT)
     if behavior not in {"B1", "B2"}:
         return base, CONTRACT + "/v0.2"
-    notes = (NOTES / (behavior.lower() + ".txt")).read_text(encoding="utf-8")
-    return base + "\n\n" + notes, VERSION + "/" + behavior + "/" + CONTRACT + "/v0.2"
+    notes = (notes_dir / (behavior.lower() + ".txt")).read_text(encoding="utf-8")
+    return base + "\n\n" + notes, version + "/" + behavior + "/" + CONTRACT + "/v0.2"
 
 
-def candidate_request(original):
+def candidate_request(original, notes_dir=NOTES, version=VERSION):
     """Change only the evaluator system prompt/version; never repair payloads."""
     require(set(original) == REQUEST_KEYS, "Unexpected request fields")
     require(original["role"] == "evaluator", "Candidate is evaluator-only")
@@ -41,7 +41,7 @@ def candidate_request(original):
             original["prompt_version"] == CONTRACT + "/v0.2", "Expected frozen baseline request")
     validate_payload(original["payload"])
     result = copy.deepcopy(original)
-    result["system_prompt"], result["prompt_version"] = candidate_prompt(original["payload"]["behavior"])
+    result["system_prompt"], result["prompt_version"] = candidate_prompt(original["payload"]["behavior"], notes_dir, version)
     return result
 
 

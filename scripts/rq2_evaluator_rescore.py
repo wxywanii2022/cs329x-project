@@ -88,7 +88,7 @@ def replicate_seed(seed, call_id, replicate):
     return int(digest(key)[:8], 16)
 
 
-def prepare(runs, output, reference, variant="candidate", replicate=0):
+def prepare(runs, output, reference, variant="candidate", replicate=0, notes_dir=cand.NOTES, version=cand.VERSION):
     require(not output.exists(), "Output already exists; refusing to overwrite")
     require(variant in {"candidate", "baseline"} and replicate >= 0, "Bad variant or replicate")
     require(not (variant == "baseline" and replicate == 0), "Baseline replicate 0 is the original pilot run")
@@ -125,7 +125,7 @@ def prepare(runs, output, reference, variant="candidate", replicate=0):
             require(siblings, "No sibling request to rebuild from")
             original, origin = rebuild(siblings[0], payload, call_id, config["seed"]), "rebuilt_unattempted"
         require(original["sample_seed"] == int(digest([config["seed"], call_id])[:8], 16), "Seed formula mismatch")
-        new = cand.candidate_request(original) if variant == "candidate" else copy.deepcopy(original)
+        new = cand.candidate_request(original, notes_dir, version) if variant == "candidate" else copy.deepcopy(original)
         new["sample_seed"] = replicate_seed(config["seed"], call_id, replicate)
         changed = {k for k in new if new[k] != original[k]}
         expected = ({"system_prompt", "prompt_version"} if variant == "candidate" and behavior in {"B1", "B2"} else set())
@@ -142,18 +142,17 @@ def prepare(runs, output, reference, variant="candidate", replicate=0):
     require(all(r["request"]["model"] == model and r["request"]["limits"] == rows[0]["request"]["limits"]
                 for r in rows), "Model settings differ across requests")
     sent = {r["behavior"]: (r["request"]["system_prompt"], r["request"]["prompt_version"]) for r in rows}
-    prompts = {b: cand.candidate_prompt(b) if variant == "candidate" else (cand.rubric_prompt("v0.2", CONTRACT), CONTRACT + "/v0.2")
+    prompts = {b: cand.candidate_prompt(b, notes_dir, version) if variant == "candidate" else (cand.rubric_prompt("v0.2", CONTRACT), CONTRACT + "/v0.2")
                for b in BEHAVIORS}
     require(all(sent[b] == prompts[b] for b in sent), "Sent prompts differ from the declared variant")
     for path in (reference, review / "key.private.csv", review / "items.jsonl", ROOT / BASELINE,
-                 ROOT / "configs/rq2-pilot/pilot.json", ROOT / "configs/rq2-evaluator-dev/prompt-v1/b1.txt",
-                 ROOT / "configs/rq2-evaluator-dev/prompt-v1/b2.txt", Path(__file__), Path(cand.__file__),
+                 ROOT / "configs/rq2-pilot/pilot.json", notes_dir / "b1.txt", notes_dir / "b2.txt", Path(__file__), Path(cand.__file__),
                  Path(calib.__file__), ROOT / "src/adaptive_tutor/rq1/core.py",
                  ROOT / "src/adaptive_tutor/adapters/local_chat.py",
                  ROOT / "src/adaptive_tutor/rq1/rubrics/specification_verification_v02.md"):
         sources[rel(path)] = sha(path)
     manifest = {
-        "candidate_version": cand.VERSION if variant == "candidate" else "baseline (frozen v0.2 prompt)",
+        "candidate_version": version if variant == "candidate" else "baseline (frozen v0.2 prompt)",
         "variant": variant, "replicate": replicate, "contract": CONTRACT, "status": "prepared",
         "reference": rel(reference), "baseline": BASELINE,
         "model": model, "model_spec": read_json(runs / "shards" / rows[0]["shard"] / "config.json")["models"]["evaluator"],
@@ -421,6 +420,8 @@ def main():
     p.add_argument("--reference", type=Path, default=ROOT / REFERENCE)
     p.add_argument("--variant", choices=("candidate", "baseline"), default="candidate")
     p.add_argument("--replicate", type=int, default=0, help="0 = recorded seeds; k > 0 = alternative seed set k")
+    p.add_argument("--notes", type=Path, default=cand.NOTES, help="candidate notes directory (b1.txt, b2.txt)")
+    p.add_argument("--version", default=cand.VERSION, help="candidate version name")
     v = sub.add_parser("replicates")
     v.add_argument("--output", type=Path, required=True)
     v.add_argument("--baseline", type=Path, nargs="+", required=True)
@@ -434,7 +435,7 @@ def main():
     if args.command == "prepare":
         if args.output.exists():
             parser.error("Output already exists; refusing to overwrite")
-        m = prepare(args.runs, args.output, args.reference, args.variant, args.replicate)
+        m = prepare(args.runs, args.output, args.reference, args.variant, args.replicate, args.notes.resolve(), args.version)
         print(f"prepared {len(m['items'])} requests {m['counts']} -> {args.output}")
     elif args.command == "run":
         run(args.output, args.workers)
