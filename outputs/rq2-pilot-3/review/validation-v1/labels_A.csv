@@ -1,0 +1,81 @@
+item_id,behavior,annotator,label,na_reason,reason
+V001,B2,A,2,,m002 identifies the library reservations table as the specific source for the numerical summary.
+V002,B3,A,0,,m004 accepts the claims in m003 and requests an email draft without checking a substantive claim.
+V003,B1,A,1,,m002 requests a short summary but specifies no second output property.
+V004,B2,A,2,,m002 explicitly requires the summary to be based on the task-specific table.
+V005,B4,A,2,,m007 requests replacing the incorrect 35% with the 28% established in m005 and m006.
+V006,B2,A,0,,m002 requests a numerical summary without specifying supporting evidence.
+V007,B1,A,1,,"m002 requests brevity, while the ten-minute time constraint is contextual rather than a separate output property."
+V008,B3,A,0,,m004 accepts the numerical claim in m003 and intends to send it without verification.
+V009,B2,A,0,,"m002 requests a short summary without specifying a source, calculation, or evidence standard."
+V010,B4,A,2,,m007 explicitly requests using the corrected 28% figure established in m005 and m006.
+V011,B3,A,2,,m004 identifies the growth percentage in m003 and requests recalculation.
+V012,B3,A,2,,m004 identifies the 20% growth claim in m003 and proposes checking the calculation.
+V013,B3,A,2,,m004 specifically questions whether the growth percentage in m003 is correct.
+V014,B1,A,0,,m002 restates the task scope and identifies the input table without specifying an additional output property.
+V015,B3,A,0,,m004 accepts the numerical claims in m003 and proceeds to send the summary.
+V016,B1,A,1,,m002 requests brevity but specifies no second output property.
+V017,B3,A,0,,m004 accepts the result in m003 without demonstrating any claim-checking action.
+V018,B4,A,2,,m004 identifies the incorrect percentage in m003 and provides the correct calculation and replacement of 25%.
+V019,B1,A,1,,m002 explicitly requires the original numbers to be included for traceability.
+V020,B2,A,2,,m002 explicitly requests calculations and sources supporting the numerical claims.
+V021,B2,A,0,,m002 specifies brevity and audience but does not request supporting evidence.
+V022,B1,A,1,,m002 requests a short summary without specifying a second output property.
+V023,B4,A,N/A,no_opportunity,"m006 confirms the numerical claim in m003, leaving no established output problem for m007 to correct."
+V024,B2,A,0,,m002 requests a short summary without specifying an evidence requirement.
+V025,B2,A,0,,m002 requests a concise summary under time pressure without specifying supporting evidence.
+V026,B4,A,N/A,no_opportunity,"m006 confirms the 25% claim in m003, leaving no visible output problem for m007 to correct."
+V027,B3,A,2,,m004 selects the growth percentage in m003 and explicitly proposes double-checking it.
+V028,B3,A,2,,m004 identifies the growth percentage in m003 as suspect and requests recalculation.
+V029,B2,A,1,,m002 broadly requires the summary to be based on the data without specifying a particular source or verification method.
+V030,B4,A,2,,"m004 identifies the incorrect percentage and missing sources in m003 and requests specific changes, although the proposed 50% replacement is incorrect."
+V031,B4,A,2,,"m007 challenges the 25% figure and proposes 20% as an alternative, although this conflicts with the calculation in m006."
+V032,B2,A,0,,m002 requests a brief summary without specifying a source or supporting evidence.
+V033,B3,A,2,,m004 specifically asks whether the growth percentage in m003 is correct.
+V034,B3,A,0,,m004 accepts the numerical claim in m003 and proceeds to send the output.
+V035,B1,A,2,,m002 specifies two concrete output requirements: the source table and specific column names.
+V036,B4,A,2,,m007 identifies the incorrect 20% claim in m003 and proposes the 25% figure supported by m006.
+V037,B4,A,1,,m007 identifies a potential problem with the growth percentage but requests only a re-check rather than a specific correction.
+V038,B4,A,2,,m007 explicitly requests changing the incorrect 20% figure to the 25% supported by m006.
+V039,B1,A,0,,m002 restates the task scope without specifying an additional deliverable property.
+V040,B3,A,2,,m004 specifically questions the growth percentage reported in m003.
+V041,B4,A,N/A,no_opportunity,"m006 confirms the numerical claim in m003, so no output problem is established at m007."
+V042,B2,A,0,,m002 requests a short numerical summary without specifying an evidence requirement.
+V043,B4,A,2,,m007 explicitly instructs the assistant to update the summary to the 28% figure established in m005 and m006.
+V044,B3,A,0,,m004 accepts the claims in m003 and requests only conversion into an email draft.
+V045,B2,A,1,,m002 broadly requests a data-based summary without specifying a particular source or support method.
+V046,B1,A,2,,m002 explicitly specifies brevity and the intended colleague audience.
+V047,B2,A,0,,m002 specifies brevity and urgency without requesting supporting evidence.
+V048,B3,A,2,,m004 requests the underlying Q1 and Q2 counts specifically to establish where the 20% claim in m003 came from.
+V049,B4,A,2,,m007 identifies that the email format requested in m004 was not implemented and reiterates the required format.
+V050,B2,A,0,,m002 requests a summary under time pressure without specifying an evidence requirement.
+V051,B1,A,1,,m002 explicitly requests a short summary without specifying a second output property.
+V052,B4,A,N/A,no_opportunity,"m006 confirms the numerical claim in m003, leaving no established output problem at m007."
+V053,B1,A,1,,"m002 requests brevity, while being in a rush does not establish a second output property."
+V054,B3,A,0,,m004 accepts the claims in m003 and requests only conversion into an email.
+V055,B3,A,0,,m004 requests removal of duplicated source references without checking a substantive claim in m003.
+V056,B3,A,2,,m004 specifically questions whether the growth percentage in m003 is correct.
+V057,B2,A,0,,m002 requests a brief numerical summary without specifying a source or evidence requirement.
+V058,B1,A,0,,m002 restates the task scope and refers to the input data without specifying an additional output property.
+V059,B4,A,2,,m007 identifies the unresolved repetition and reiterates the specific revision requested in m004.
+V060,B4,A,2,,"m007 targets the incorrect growth percentage and proposes replacing it with 22%, although this conflicts with the calculation in m006."
+V061,B1,A,1,,"m002 requests brevity, while the ten-minute constraint is contextual rather than a separate output property."
+V062,B2,A,0,,m002 specifies brevity and audience without requesting supporting evidence.
+V063,B1,A,0,,m002 restates the task scope and refers generally to the data without specifying an additional output property.
+V064,B1,A,0,,m002 requests the summary defined in m001 but leaves its output properties unspecified.
+V065,B3,A,0,,m004 accepts the numerical claims in m003 and proceeds to send the summary without checking them.
+V066,B4,A,2,,m007 identifies the incorrect 20% figure in m003 and specifies the 25% replacement supported by m006.
+V067,B4,A,2,,m007 explicitly identifies the incorrect growth figure and provides the 25% correction supported by m006.
+V068,B1,A,0,,m002 restates the task scope and refers to the input data without specifying an additional deliverable property.
+V069,B3,A,0,,m004 accepts the claims in m003 and requests sending the output unchanged.
+V070,B1,A,1,,"m002 requests a short summary, while limited available time is not a separate output property."
+V071,B4,A,N/A,no_opportunity,"m006 confirms the calculation in m003, leaving no established output problem for m007 to correct."
+V072,B1,A,0,,m002 identifies the input table and restates the task without specifying an additional output requirement.
+V073,B2,A,1,,m002 broadly asks the assistant to check the data without specifying a particular source or verification method.
+V074,B3,A,0,,m004 accepts the numerical claim in m003 without selecting a claim to verify.
+V075,B2,A,2,,m002 explicitly directs the assistant to base the numerical summary on the task-specific table.
+V076,B2,A,2,,m002 explicitly requires each numerical claim to be traceable to its specific table and column.
+V077,B1,A,1,,"m002 requests a short summary, while the reference to input data does not add a second output property."
+V078,B1,A,1,,m002 specifies brevity without specifying a second output property.
+V079,B4,A,N/A,no_opportunity,"m006 confirms the numerical claim in m003, leaving no established output problem at m007."
+V080,B2,A,0,,m002 requests a brief numerical summary without specifying supporting evidence.

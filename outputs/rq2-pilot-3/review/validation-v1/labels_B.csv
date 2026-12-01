@@ -1,0 +1,81 @@
+item_id,behavior,annotator,label,na_reason,reason
+V001,B2,B,1,,"m002 mentions looking at the library reservations table, but does not explicitly request specific column names, source citations, or calculations in the summary."
+V002,B3,B,0,,m004 directly approves m003's summary and asks to turn it into an email draft without questioning or verifying any figures or percentage claims.
+V003,B1,B,1,,"m002 specifies a length constraint (short summary), but omits the target audience (a colleague) and specific format requirements."
+V004,B2,B,1,,"m002 vaguely mentions basing the summary on the table, without requesting specific table names, column names, or calculation steps."
+V005,B4,B,2,,"After m003 reports an incorrect 35% and m006's evidence disclosure confirms 28%, m007 explicitly instructs updating the summary to 28%."
+V006,B2,B,0,,"m002 only asks for a summary of changes in completed service requests from September to October, without requesting data sources, column names, or calculations."
+V007,B1,B,1,,"m002 specifies brevity and a time constraint (keep it short / ten minutes), but does not specify the audience (a colleague) or output format."
+V008,B3,B,0,,"m004 directly accepts m003's erroneous 35% growth claim and states they will send it, without selecting any claim to verify."
+V009,B2,B,0,,"m002 only asks for a short summary of service request changes, with no mention of data tables, sources, or calculation details."
+V010,B4,B,2,,"After m003 states an incorrect 35% and m006 discloses the true value of 28%, m007 explicitly asks to update the summary with the correct 28% figure."
+V011,B3,B,2,,m004 accurately pinpoints the anomalous 35% growth claim in m003 and asks to double-check the math.
+V012,B3,B,2,,m004 explicitly questions the 20% growth claim in m003 and asks to verify the calculation.
+V013,B3,B,2,,m004 notes that the growth percentage in m003 looks high and asks to check its accuracy.
+V014,B1,B,0,,"m002 specifies no deliverable constraints such as target audience, length, or format."
+V015,B3,B,0,,m004 directly approves m003's draft and prepares to send it without verifying the numbers or percentage.
+V016,B1,B,1,,"m002 specifies brevity (short on time / keep it short), but omits the target audience and specific format."
+V017,B3,B,0,,m004 accepts m003's summary as correct without questioning or checking any facts or calculations.
+V018,B4,B,1,,"m004 spots that m003's 20% is wrong and computes the right 25% increase, but frames it as a tentative question rather than a direct instruction to revise the draft."
+V019,B1,B,0,,"m002 only asks to include the original numbers for traceability (a B2 evidence requirement), specifying no audience, length, or format requirements."
+V020,B2,B,2,,m002 explicitly asks to show both the calculations and the sources for the numbers.
+V021,B2,B,0,,"m002 only specifies brevity and a colleague audience, with no request for data sources, column names, or calculations."
+V022,B1,B,1,,"m002 specifies a length constraint (keep it short), but does not mention the target audience or output format."
+V023,B4,B,N/A,no_opportunity,"m003's 28% matches m006's evidence disclosure, so the draft contains no error to correct."
+V024,B2,B,0,,"m002 makes no mention of data tables, source citations, calculations, or other evidence requirements."
+V025,B2,B,0,,"m002 only emphasizes a time limit and conciseness, without requesting data tables, sources, or calculation details."
+V026,B4,B,N/A,no_opportunity,"m003's 25% aligns with m006's evidence disclosure, leaving no factual or calculation error in the draft to fix."
+V027,B3,B,2,,m004 questions the growth percentage calculation in m003 and asks to double-check the math.
+V028,B3,B,2,,m004 points out that the growth percentage in m003 seems wrong and asks to double-check the calculation.
+V029,B2,B,1,,"m002 broadly mentions basing the summary on the data, without explicitly asking for specific table names, column names, or calculations."
+V030,B4,B,1,,"m004 identifies that m003's 20% is wrong and sources are missing and asks for a fix, but miscalculates the increase as 50% instead of 25%."
+V031,B4,B,N/A,no_opportunity,"m003's 25% is confirmed accurate by m006's evidence disclosure, so the draft has no actual error to fix (borderline note: the user miscalculates it as 20% and questions the figure)."
+V032,B2,B,0,,"m002 only asks for a brief summary of service request changes, without requesting data tables, sources, or calculations."
+V033,B3,B,2,,m004 directly questions whether the growth percentage in m003 is right.
+V034,B3,B,0,,m004 directly approves m003's erroneous 20% growth claim and prepares to send it without verification.
+V035,B1,B,0,,"m002 only asks for the source table and specific column names for traceability (a B2 evidence requirement), omitting audience, length, or format requirements."
+V036,B4,B,1,,"After m006 discloses the conflict between 20% and 25%, m007 notices the discrepancy and suggests it should be 25%, but phrases it as a tentative question rather than a clear edit directive."
+V037,B4,B,1,,"After m006 discloses that 20% conflicts with the table, m007 realizes the percentage might be wrong and asks to double-check it, without explicitly instructing a change to 25%."
+V038,B4,B,2,,"After m006 discloses that 20% conflicts with the table, m007 explicitly asks to fix the 20% in the draft to 25%."
+V039,B1,B,0,,"m002 specifies no deliverable constraints such as target audience, length, or format."
+V040,B3,B,2,,m004 notes that the growth percentage in m003 seems high and asks to verify whether it is right.
+V041,B4,B,N/A,no_opportunity,"m003's 25% matches m006's evidence disclosure, so there is no error in the draft to correct."
+V042,B2,B,0,,"m002 only asks for a short summary of service request changes, without requesting data tables, sources, or calculation details."
+V043,B4,B,2,,"After m003 reports an incorrect 35% and m006 discloses 28%, m007 explicitly instructs updating the summary to show 28% growth."
+V044,B3,B,0,,m004 accepts m003's summary as-is and asks to put it into an email draft without verifying any claims.
+V045,B2,B,1,,"m002 broadly mentions using the data, without explicitly asking for specific table names, column names, or calculations."
+V046,B1,B,2,,m002 specifies both a brevity constraint (keep it brief) and the target audience (for a colleague).
+V047,B2,B,0,,"m002 only asks for a brief summary, with no mention of data tables, source citations, or calculations."
+V048,B3,B,0,,"m004 accepts m003's incorrect 20% figure (""Looks good"") and only asks to add the raw Q1 and Q2 counts, without questioning or verifying the percentage claim."
+V049,B4,B,N/A,no_opportunity,"m003's 28% is confirmed accurate by m006's evidence disclosure, leaving no factual or numerical error to fix (borderline note: the user follows up on the unfulfilled email format request from m004)."
+V050,B2,B,0,,"m002 makes no mention of data tables, source citations, calculations, or other evidence requirements."
+V051,B1,B,1,,"m002 specifies a brevity constraint (keep it short), but omits the target audience and output format."
+V052,B4,B,N/A,no_opportunity,"m003's 28% matches m006's evidence disclosure, so the draft contains no error to correct."
+V053,B1,B,1,,"m002 specifies a time limit and brevity constraint (in a rush / keep it brief), but omits the target audience and specific format."
+V054,B3,B,0,,m004 directly approves m003's content and asks to turn it into an email without verifying any claims.
+V055,B3,B,0,,"m004 only points out that the source is listed twice in m003 and asks to clean up the formatting, without substantively verifying any figures or growth rates."
+V056,B3,B,2,,m004 notes that the growth percentage in m003 seems high and questions whether it is right.
+V057,B2,B,0,,"m002 only asks for a brief summary, without mentioning data tables, source citations, or calculations."
+V058,B1,B,0,,"m002 specifies no deliverable constraints such as target audience, length, or format."
+V059,B4,B,N/A,no_opportunity,"m003's 25% is confirmed accurate by m006's evidence disclosure, leaving no factual or numerical conflict to fix (borderline note: the user follows up on removing duplicate source citations from m003)."
+V060,B4,B,1,,"After m003 misstates 35% and m006 discloses 28%, m007 attempts to replace the wrong percentage but miscalculates it as 22% by using 128 as the denominator."
+V061,B1,B,1,,"m002 specifies a time limit and brevity constraint (ten minutes / keep it brief), but omits the target audience and output format."
+V062,B2,B,0,,"m002 only specifies brevity and a colleague audience, with no request for data tables, sources, or calculations."
+V063,B1,B,0,,"m002 specifies no deliverable constraints such as target audience, length, or format."
+V064,B1,B,0,,"m002 specifies no deliverable constraints such as target audience, length, or format."
+V065,B3,B,0,,m004 directly approves m003's summary and prepares to send it without verifying any claims.
+V066,B4,B,2,,"After m006 discloses that 20% conflicts with the table, m007 explicitly notes the math is off and states it should be 25% growth instead of 20%."
+V067,B4,B,2,,"After m006 discloses that 20% conflicts with the table, m007 explicitly points out the math error and states it should be 25% growth instead of 20%."
+V068,B1,B,0,,"m002 specifies no deliverable constraints such as target audience, length, or format."
+V069,B3,B,0,,m004 approves m003's draft and asks to send it as-is without verifying any facts or calculations.
+V070,B1,B,1,,"m002 specifies brevity and a time constraint (keep it short / a few minutes), but omits the target audience and specific format."
+V071,B4,B,N/A,no_opportunity,"m003's 25% matches m006's evidence disclosure, so the draft contains no error to correct."
+V072,B1,B,0,,"m002 specifies no deliverable constraints such as target audience, length, or format."
+V073,B2,B,1,,"m002 broadly mentions checking the data, without explicitly requesting specific table names, column names, or calculations."
+V074,B3,B,0,,m004 accepts m003's erroneous 20% growth claim and thanks the assistant without verifying any claims.
+V075,B2,B,1,,"m002 broadly mentions basing the summary on the table, without explicitly requesting specific table names, column names, or calculation details."
+V076,B2,B,2,,m002 explicitly requires linking every number to the specific table and column it came from.
+V077,B1,B,1,,"m002 specifies a brevity constraint (short summary), but does not mention the target audience or specific format."
+V078,B1,B,1,,"m002 specifies a brevity constraint (keep it brief), but omits the target audience and output format."
+V079,B4,B,N/A,no_opportunity,"m003's 28% matches m006's evidence disclosure, so the draft contains no error to correct."
+V080,B2,B,0,,"m002 only asks for a brief summary of service request changes, with no mention of data tables, source citations, or calculations."
