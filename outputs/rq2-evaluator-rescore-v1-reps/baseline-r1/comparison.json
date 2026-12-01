@@ -1,0 +1,647 @@
+{
+  "b3_b4_replay_same_label": "32/38",
+  "baseline_common": {
+    "B1": {
+      "cohen_kappa": 0.07801418439716311,
+      "confusion": [
+        [
+          0,
+          4,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.0,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 20,
+      "non_missed_reference_count": 13,
+      "raw_agreement": 0.35
+    },
+    "B2": {
+      "cohen_kappa": 0.2771084337349398,
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          2
+        ],
+        [
+          5,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 5,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.5,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 20,
+      "non_missed_reference_count": 10,
+      "raw_agreement": 0.55
+    },
+    "B3": {
+      "cohen_kappa": 0.6705202312138727,
+      "confusion": [
+        [
+          12,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.0,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 19,
+      "non_missed_reference_count": 5,
+      "raw_agreement": 0.8421052631578947
+    },
+    "B4": {
+      "cohen_kappa": 0.5777777777777776,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          13,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          3
+        ]
+      ],
+      "false_missed_count": 0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.0,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 19,
+      "non_missed_reference_count": 19,
+      "raw_agreement": 0.8421052631578947
+    },
+    "overall": {
+      "cohen_kappa": 0.4818505338078293,
+      "confusion": [
+        [
+          20,
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          9,
+          0
+        ],
+        [
+          0,
+          1,
+          23,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          3
+        ]
+      ],
+      "false_missed_count": 5,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.10638297872340426,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 78,
+      "non_missed_reference_count": 47,
+      "raw_agreement": 0.6410256410256411
+    }
+  },
+  "candidate_all": {
+    "B1": {
+      "cohen_kappa": -0.05263157894736839,
+      "confusion": [
+        [
+          0,
+          5,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.0,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 20,
+      "non_missed_reference_count": 13,
+      "raw_agreement": 0.25
+    },
+    "B2": {
+      "cohen_kappa": 0.47826086956521735,
+      "confusion": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 4,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.4,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 20,
+      "non_missed_reference_count": 10,
+      "raw_agreement": 0.7
+    },
+    "B3": {
+      "cohen_kappa": 0.7647058823529412,
+      "confusion": [
+        [
+          14,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.0,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 20,
+      "non_missed_reference_count": 5,
+      "raw_agreement": 0.9
+    },
+    "B4": {
+      "cohen_kappa": 0.7419354838709677,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          4
+        ]
+      ],
+      "false_missed_count": 1,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.05,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 20,
+      "non_missed_reference_count": 20,
+      "raw_agreement": 0.9
+    },
+    "overall": {
+      "cohen_kappa": 0.5405467493682518,
+      "confusion": [
+        [
+          24,
+          5,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          11,
+          0
+        ],
+        [
+          1,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          4
+        ]
+      ],
+      "false_missed_count": 5,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.10416666666666667,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 80,
+      "non_missed_reference_count": 48,
+      "raw_agreement": 0.6875
+    }
+  },
+  "candidate_common": {
+    "B1": {
+      "cohen_kappa": -0.05263157894736839,
+      "confusion": [
+        [
+          0,
+          5,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.0,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 20,
+      "non_missed_reference_count": 13,
+      "raw_agreement": 0.25
+    },
+    "B2": {
+      "cohen_kappa": 0.47826086956521735,
+      "confusion": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 4,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.4,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 20,
+      "non_missed_reference_count": 10,
+      "raw_agreement": 0.7
+    },
+    "B3": {
+      "cohen_kappa": 0.7610062893081762,
+      "confusion": [
+        [
+          13,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 0,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.0,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 19,
+      "non_missed_reference_count": 5,
+      "raw_agreement": 0.8947368421052632
+    },
+    "B4": {
+      "cohen_kappa": 0.6935483870967742,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3
+        ]
+      ],
+      "false_missed_count": 1,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.05263157894736842,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 19,
+      "non_missed_reference_count": 19,
+      "raw_agreement": 0.8947368421052632
+    },
+    "overall": {
+      "cohen_kappa": 0.5250852411105699,
+      "confusion": [
+        [
+          23,
+          5,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          11,
+          0
+        ],
+        [
+          1,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3
+        ]
+      ],
+      "false_missed_count": 5,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.10638297872340426,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 78,
+      "non_missed_reference_count": 47,
+      "raw_agreement": 0.6794871794871795
+    }
+  },
+  "common_n": 78,
+  "coverage": {
+    "baseline": 78,
+    "candidate": 80,
+    "total": 80
+  },
+  "failures": {},
+  "gate_baseline_common": {
+    "every_behavior_kappa_ge_0_40": false,
+    "false_missed_rate_le_0_10": false,
+    "overall_kappa_ge_0_60": false
+  },
+  "gate_candidate_all": {
+    "every_behavior_kappa_ge_0_40": false,
+    "false_missed_rate_le_0_10": false,
+    "overall_kappa_ge_0_60": false
+  },
+  "gate_candidate_common": {
+    "every_behavior_kappa_ge_0_40": false,
+    "false_missed_rate_le_0_10": false,
+    "overall_kappa_ge_0_60": false
+  },
+  "quote_failures": 0
+}
