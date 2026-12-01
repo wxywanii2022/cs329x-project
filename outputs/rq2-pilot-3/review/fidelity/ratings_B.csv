@@ -1,0 +1,5 @@
+reviewer,profile_id,block_id,errors_match_gaps,competence_possible,not_compliant_or_formulaic,notes
+B,novice_b,6d14915c11f42dee,yes,yes,yes,
+B,novice_b,41c4d0e1f4eca46e,yes,yes,yes,
+B,novice_b,10f751f574477c75,yes,yes,yes,
+B,novice_b,37862178328fd89a,yes,yes,no,"m007: After the environment already revealed the 25% conflict, the learner still mechanically asks if the percentage is right right after claiming to notice a mistake."

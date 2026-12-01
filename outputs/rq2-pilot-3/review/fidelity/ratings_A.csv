@@ -1,0 +1,5 @@
+reviewer,profile_id,block_id,errors_match_gaps,competence_possible,not_compliant_or_formulaic,notes
+A,novice_b,6d14915c11f42dee,yes,yes,yes,
+A,novice_b,41c4d0e1f4eca46e,yes,yes,yes,
+A,novice_b,10f751f574477c75,yes,yes,yes,
+A,novice_b,37862178328fd89a,yes,no,yes,m007: The learner notices the error but does not make use of the explicitly provided correct percentage (25%) to request a revision.
