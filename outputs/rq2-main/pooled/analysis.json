@@ -1,0 +1,385 @@
+{
+  "blocks": 144,
+  "pairs": [
+    "heldout_01",
+    "heldout_02",
+    "heldout_03",
+    "heldout_04",
+    "heldout_05",
+    "heldout_06"
+  ],
+  "contrasts": {
+    "all:full-no_coaching": {
+      "n": 138,
+      "pairs": 6,
+      "mean": 10.93,
+      "ci95": [
+        5.38,
+        16.3
+      ]
+    },
+    "all:without_assessment-no_coaching": {
+      "n": 137,
+      "pairs": 6,
+      "mean": 2.55,
+      "ci95": [
+        -2.86,
+        7.94
+      ]
+    },
+    "all:without_background-no_coaching": {
+      "n": 137,
+      "pairs": 6,
+      "mean": 12.9,
+      "ci95": [
+        7.85,
+        17.89
+      ]
+    },
+    "all:full-without_assessment": {
+      "n": 141,
+      "pairs": 6,
+      "mean": 8.48,
+      "ci95": [
+        1.65,
+        14.64
+      ]
+    },
+    "all:full-without_background": {
+      "n": 140,
+      "pairs": 6,
+      "mean": -1.88,
+      "ci95": [
+        -6.09,
+        2.45
+      ]
+    },
+    "expert:full-no_coaching": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 15.51,
+      "ci95": [
+        6.47,
+        23.87
+      ]
+    },
+    "expert:without_assessment-no_coaching": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 4.34,
+      "ci95": [
+        -2.9,
+        12.15
+      ]
+    },
+    "expert:without_background-no_coaching": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 13.92,
+      "ci95": [
+        6.51,
+        21.57
+      ]
+    },
+    "expert:full-without_assessment": {
+      "n": 48,
+      "pairs": 6,
+      "mean": 11.55,
+      "ci95": [
+        1.91,
+        20.83
+      ]
+    },
+    "expert:full-without_background": {
+      "n": 48,
+      "pairs": 6,
+      "mean": 1.3,
+      "ci95": [
+        -5.99,
+        8.07
+      ]
+    },
+    "intermediate:full-no_coaching": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 12.06,
+      "ci95": [
+        4.17,
+        19.79
+      ]
+    },
+    "intermediate:without_assessment-no_coaching": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 0.27,
+      "ci95": [
+        -7.89,
+        7.18
+      ]
+    },
+    "intermediate:without_background-no_coaching": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 12.41,
+      "ci95": [
+        3.73,
+        21.39
+      ]
+    },
+    "intermediate:full-without_assessment": {
+      "n": 48,
+      "pairs": 6,
+      "mean": 10.68,
+      "ci95": [
+        0.26,
+        22.4
+      ]
+    },
+    "intermediate:full-without_background": {
+      "n": 48,
+      "pairs": 6,
+      "mean": -1.22,
+      "ci95": [
+        -9.98,
+        7.29
+      ]
+    },
+    "novice:full-no_coaching": {
+      "n": 44,
+      "pairs": 6,
+      "mean": 4.83,
+      "ci95": [
+        -3.17,
+        13.07
+      ]
+    },
+    "novice:without_assessment-no_coaching": {
+      "n": 43,
+      "pairs": 6,
+      "mean": 3.1,
+      "ci95": [
+        -6.15,
+        13.1
+      ]
+    },
+    "novice:without_background-no_coaching": {
+      "n": 43,
+      "pairs": 6,
+      "mean": 12.31,
+      "ci95": [
+        2.33,
+        23.93
+      ]
+    },
+    "novice:full-without_assessment": {
+      "n": 45,
+      "pairs": 6,
+      "mean": 2.87,
+      "ci95": [
+        -7.67,
+        11.41
+      ]
+    },
+    "novice:full-without_background": {
+      "n": 44,
+      "pairs": 6,
+      "mean": -6.06,
+      "ci95": [
+        -16.47,
+        2.5
+      ]
+    }
+  },
+  "behaviors": {
+    "all:B1": {
+      "n": 134,
+      "pairs": 6,
+      "mean": 0.22,
+      "ci95": [
+        0.05,
+        0.4
+      ]
+    },
+    "all:B2": {
+      "n": 138,
+      "pairs": 6,
+      "mean": 0.38,
+      "ci95": [
+        0.19,
+        0.59
+      ]
+    },
+    "all:B3": {
+      "n": 116,
+      "pairs": 6,
+      "mean": 0.19,
+      "ci95": [
+        0.0,
+        0.38
+      ]
+    },
+    "all:B4": {
+      "n": 136,
+      "pairs": 6,
+      "mean": 0.02,
+      "ci95": [
+        -0.08,
+        0.12
+      ]
+    },
+    "expert:B1": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 0.34,
+      "ci95": [
+        -0.02,
+        0.69
+      ]
+    },
+    "expert:B2": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 0.6,
+      "ci95": [
+        0.24,
+        0.96
+      ]
+    },
+    "expert:B3": {
+      "n": 42,
+      "pairs": 6,
+      "mean": 0.29,
+      "ci95": [
+        -0.06,
+        0.64
+      ]
+    },
+    "expert:B4": {
+      "n": 45,
+      "pairs": 6,
+      "mean": -0.02,
+      "ci95": [
+        -0.09,
+        0.0
+      ]
+    },
+    "intermediate:B1": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 0.23,
+      "ci95": [
+        0.06,
+        0.41
+      ]
+    },
+    "intermediate:B2": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 0.55,
+      "ci95": [
+        0.26,
+        0.85
+      ]
+    },
+    "intermediate:B3": {
+      "n": 36,
+      "pairs": 6,
+      "mean": -0.06,
+      "ci95": [
+        -0.5,
+        0.39
+      ]
+    },
+    "intermediate:B4": {
+      "n": 47,
+      "pairs": 6,
+      "mean": 0.06,
+      "ci95": [
+        -0.15,
+        0.28
+      ]
+    },
+    "novice:B1": {
+      "n": 40,
+      "pairs": 6,
+      "mean": 0.07,
+      "ci95": [
+        -0.26,
+        0.42
+      ]
+    },
+    "novice:B2": {
+      "n": 44,
+      "pairs": 6,
+      "mean": -0.02,
+      "ci95": [
+        -0.3,
+        0.27
+      ]
+    },
+    "novice:B3": {
+      "n": 38,
+      "pairs": 6,
+      "mean": 0.32,
+      "ci95": [
+        0.06,
+        0.6
+      ]
+    },
+    "novice:B4": {
+      "n": 44,
+      "pairs": 6,
+      "mean": 0.02,
+      "ci95": [
+        -0.21,
+        0.27
+      ]
+    }
+  },
+  "baseline": {
+    "all": 53.96,
+    "expert": 58.51,
+    "intermediate": 60.07,
+    "novice": 42.84
+  },
+  "failures": {
+    "all": {
+      "no_coaching": 5,
+      "without_assessment": 2,
+      "without_background": 3,
+      "full": 1
+    },
+    "expert": {
+      "no_coaching": 1
+    },
+    "intermediate": {
+      "no_coaching": 1
+    },
+    "novice": {
+      "without_assessment": 2,
+      "without_background": 3,
+      "no_coaching": 3,
+      "full": 1
+    }
+  },
+  "coaching": {
+    "all": {
+      "complete": 344,
+      "none": 68,
+      "declined": 20
+    },
+    "expert": {
+      "complete": 109,
+      "none": 35
+    },
+    "intermediate": {
+      "complete": 126,
+      "none": 18
+    },
+    "novice": {
+      "complete": 109,
+      "none": 15,
+      "declined": 20
+    }
+  }
+}

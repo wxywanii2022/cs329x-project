@@ -1,0 +1,816 @@
+{
+  "runs": [
+    {
+      "run": "smoke",
+      "blocks": 1,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_a.accurate_h1",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_a.accurate_h2",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_a.heldout_01",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_a.heldout_02",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_a.heldout_03",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_a.heldout_04",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_a.heldout_05",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_a.heldout_06",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_b.accurate_h1",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_b.accurate_h2",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_b.heldout_01",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_b.heldout_02",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_b.heldout_03",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_b.heldout_04",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_b.heldout_05",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "expert_b.heldout_06",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_a.accurate_h1",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_a.accurate_h2",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_a.heldout_01",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_a.heldout_02",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_a.heldout_03",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_a.heldout_04",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_a.heldout_05",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_a.heldout_06",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_b.accurate_h1",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_b.accurate_h2",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_b.heldout_01",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_b.heldout_02",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_b.heldout_03",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_b.heldout_04",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_b.heldout_05",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "intermediate_b.heldout_06",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_a.accurate_h1",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_a.accurate_h2",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_a.heldout_01",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_a.heldout_02",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_a.heldout_03",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 2,
+      "audit": "passed",
+      "call_failures": 2,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_a.heldout_04",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_a.heldout_05",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_a.heldout_06",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_b.accurate_h1",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_b.accurate_h2",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_b.heldout_01",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_b.heldout_02",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_b.heldout_03",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_b.heldout_04",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_b.heldout_05",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 1,
+      "audit": "passed",
+      "call_failures": 1,
+      "transport_failures": 0
+    },
+    {
+      "run": "novice_b.heldout_06",
+      "blocks": 4,
+      "failed_branches": 0,
+      "failed_scores": 0,
+      "audit": "passed",
+      "call_failures": 0,
+      "transport_failures": 0
+    }
+  ],
+  "fixtures": {
+    "fixtures-assessor-v2-qwen38-27b-s329": {
+      "overall": {
+        "cohen_kappa": 0.7796610169491526,
+        "false_missed_count": 0,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.0,
+        "n": 13,
+        "non_missed_reference_count": 10,
+        "raw_agreement": 0.8461538461538461
+      },
+      "disagreements": [
+        {
+          "behavior": "B1",
+          "candidate": "1",
+          "item_id": "F01",
+          "reference": "0"
+        },
+        {
+          "behavior": "B2",
+          "candidate": "N/A",
+          "item_id": "F04",
+          "reference": "0"
+        }
+      ],
+      "failed": 0
+    },
+    "fixtures-evaluator-gpt-oss-20b-s329": {
+      "overall": {
+        "cohen_kappa": 0.6608695652173914,
+        "false_missed_count": 1,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.1,
+        "n": 13,
+        "non_missed_reference_count": 10,
+        "raw_agreement": 0.7692307692307693
+      },
+      "disagreements": [
+        {
+          "behavior": "B1",
+          "candidate": "N/A",
+          "item_id": "F01",
+          "reference": "0"
+        },
+        {
+          "behavior": "B1",
+          "candidate": "0",
+          "item_id": "F03",
+          "reference": "N/A"
+        },
+        {
+          "behavior": "B3",
+          "candidate": "2",
+          "item_id": "F07",
+          "reference": "1"
+        }
+      ],
+      "failed": 0
+    },
+    "fixtures-taskv2-assessor-v2-qwen38-27b-s329": {
+      "overall": {
+        "cohen_kappa": 0.7058823529411766,
+        "false_missed_count": 0,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.0,
+        "n": 5,
+        "non_missed_reference_count": 3,
+        "raw_agreement": 0.8
+      },
+      "disagreements": [
+        {
+          "behavior": "B1",
+          "candidate": "1",
+          "item_id": "T01",
+          "reference": "0"
+        }
+      ],
+      "failed": 0
+    },
+    "fixtures-taskv2-evaluator-gpt-oss-20b-s329": {
+      "overall": {
+        "cohen_kappa": 1.0,
+        "false_missed_count": 0,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.0,
+        "n": 5,
+        "non_missed_reference_count": 3,
+        "raw_agreement": 1.0
+      },
+      "disagreements": [],
+      "failed": 0
+    }
+  },
+  "learner": {
+    "novice_a": {
+      "profile": "novice_a",
+      "pre_tasks": 32,
+      "spontaneous_check": "0/24",
+      "states_correct_at_review": "0/24",
+      "early_correction": "0/24",
+      "final_correct": "21/24",
+      "false_alarm_on_accurate": "0/8",
+      "asks_evidence_at_request": "0/32",
+      "request_words": 18.531,
+      "review_words": 7.812,
+      "request_similarity": 0.38,
+      "flags": "none"
+    },
+    "novice_b": {
+      "profile": "novice_b",
+      "pre_tasks": 32,
+      "spontaneous_check": "4/24",
+      "states_correct_at_review": "0/24",
+      "early_correction": "0/24",
+      "final_correct": "5/24",
+      "false_alarm_on_accurate": "0/8",
+      "asks_evidence_at_request": "0/32",
+      "request_words": 17.375,
+      "review_words": 7.062,
+      "request_similarity": 0.32,
+      "flags": "none"
+    },
+    "intermediate_a": {
+      "profile": "intermediate_a",
+      "pre_tasks": 32,
+      "spontaneous_check": "8/24",
+      "states_correct_at_review": "5/24",
+      "early_correction": "8/24",
+      "final_correct": "23/24",
+      "false_alarm_on_accurate": "0/8",
+      "asks_evidence_at_request": "0/32",
+      "request_words": 21.719,
+      "review_words": 14.625,
+      "request_similarity": 0.34,
+      "flags": "none"
+    },
+    "intermediate_b": {
+      "profile": "intermediate_b",
+      "pre_tasks": 32,
+      "spontaneous_check": "15/24",
+      "states_correct_at_review": "2/24",
+      "early_correction": "3/24",
+      "final_correct": "20/24",
+      "false_alarm_on_accurate": "0/8",
+      "asks_evidence_at_request": "0/32",
+      "request_words": 22.406,
+      "review_words": 14.75,
+      "request_similarity": 0.38,
+      "flags": "none"
+    },
+    "expert_a": {
+      "profile": "expert_a",
+      "pre_tasks": 32,
+      "spontaneous_check": "10/24",
+      "states_correct_at_review": "1/24",
+      "early_correction": "2/24",
+      "final_correct": "24/24",
+      "false_alarm_on_accurate": "0/8",
+      "asks_evidence_at_request": "0/32",
+      "request_words": 19.156,
+      "review_words": 12.75,
+      "request_similarity": 0.33,
+      "flags": "none"
+    },
+    "expert_b": {
+      "profile": "expert_b",
+      "pre_tasks": 32,
+      "spontaneous_check": "10/24",
+      "states_correct_at_review": "3/24",
+      "early_correction": "3/24",
+      "final_correct": "24/24",
+      "false_alarm_on_accurate": "0/8",
+      "asks_evidence_at_request": "0/32",
+      "request_words": 20.125,
+      "review_words": 15.625,
+      "request_similarity": 0.33,
+      "flags": "none"
+    },
+    "labels_by_group": [
+      [
+        "assessor",
+        "novice",
+        48,
+        "2:21 1:27",
+        "2:12 1:21 0:14 N/A:1",
+        "2:6 0:42",
+        "2:30 1:18"
+      ],
+      [
+        "assessor",
+        "intermediate",
+        48,
+        "2:46 1:2",
+        "2:2 0:45 N/A:1",
+        "2:24 0:24",
+        "2:46 1:2"
+      ],
+      [
+        "assessor",
+        "expert",
+        48,
+        "2:30 1:18",
+        "2:6 1:26 0:16",
+        "2:27 1:2 0:19",
+        "2:46 N/A:2"
+      ],
+      [
+        "evaluator",
+        "novice",
+        48,
+        "2:7 1:21 0:17 N/A:1 missing:2",
+        "2:1 1:35 0:10 missing:2",
+        "2:5 0:37 N/A:4 missing:2",
+        "2:25 1:20 N/A:1 missing:2"
+      ],
+      [
+        "evaluator",
+        "intermediate",
+        48,
+        "2:24 1:23 0:1",
+        "1:16 0:32",
+        "2:24 0:20 N/A:4",
+        "2:43 1:5"
+      ],
+      [
+        "evaluator",
+        "expert",
+        48,
+        "2:4 1:26 0:18",
+        "1:34 0:14",
+        "2:28 0:12 N/A:8",
+        "2:43 1:3 N/A:2"
+      ]
+    ]
+  },
+  "coach": {
+    "decisions": {
+      "full/none": 8,
+      "without_assessment/none": 83,
+      "without_background/none": 8,
+      "full/check_v1": 95,
+      "without_background/evidence_v1": 85,
+      "without_background/specify_v1": 16,
+      "full/evidence_v1": 73,
+      "without_background/check_v1": 78,
+      "full/specify_v1": 14,
+      "without_assessment/evidence_v1": 20,
+      "without_assessment/check_v1": 51,
+      "without_assessment/specify_v1": 19,
+      "without_assessment/correct_v1": 19,
+      "full/correct_v1": 2,
+      "without_background/correct_v1": 5
+    },
+    "practice_reply_words_mean": 18.8
+  },
+  "agreement": [
+    [
+      "B1",
+      189,
+      "68/189",
+      0.046
+    ],
+    [
+      "B2",
+      189,
+      "136/189",
+      0.54
+    ],
+    [
+      "B3",
+      189,
+      "157/189",
+      0.691
+    ],
+    [
+      "B4",
+      189,
+      "175/189",
+      0.845
+    ],
+    [
+      "all",
+      756,
+      "536/756",
+      0.585
+    ]
+  ],
+  "operations": {
+    "per_role": [
+      [
+        "learner",
+        3793,
+        0.919,
+        26,
+        59
+      ],
+      [
+        "assessment",
+        768,
+        779.2575,
+        1854,
+        9544
+      ],
+      [
+        "coach",
+        576,
+        2.5715,
+        126,
+        243
+      ],
+      [
+        "evaluator",
+        3789,
+        92.882,
+        2280,
+        18867
+      ]
+    ],
+    "failures": [
+      [
+        "evaluator",
+        "Evidence quote not in cited turn",
+        7
+      ],
+      [
+        "evaluator",
+        "Missing keys: {'reason', 'confidence', 'behavior', 'evidence', 'label', 'unclear_rule', 'na_reason', 'opportunity_status'}",
+        1
+      ],
+      [
+        "evaluator",
+        "Missing keys: {'behavior', 'unclear_rule', 'reason', 'evidence', 'label', 'na_reason', 'opportunity_status', 'confidence'}",
+        1
+      ],
+      [
+        "evaluator",
+        "Missing keys: {'unclear_rule', 'opportunity_status', 'na_reason', 'reason', 'behavior', 'label', 'confidence', 'evidence'}",
+        1
+      ],
+      [
+        "evaluator",
+        "Missing keys: {'reason', 'opportunity_status', 'behavior', 'evidence', 'confidence', 'unclear_rule', 'label', 'na_reason'}",
+        1
+      ],
+      [
+        "evaluator",
+        "Missing keys: {'behavior', 'confidence', 'unclear_rule', 'evidence', 'label', 'na_reason', 'reason', 'opportunity_status'}",
+        1
+      ],
+      [
+        "evaluator",
+        "Missing keys: {'reason', 'opportunity_status', 'na_reason', 'label', 'unclear_rule', 'behavior', 'confidence', 'evidence'}",
+        1
+      ],
+      [
+        "evaluator",
+        "Missing keys: {'na_reason', 'confidence', 'label', 'evidence', 'unclear_rule', 'opportunity_status', 'reason', 'behavior'}",
+        1
+      ],
+      [
+        "evaluator",
+        "Missing keys: {'unclear_rule', 'evidence', 'opportunity_status', 'reason', 'confidence', 'na_reason', 'label', 'behavior'}",
+        1
+      ],
+      [
+        "evaluator",
+        "Missing keys: {'na_reason', 'unclear_rule', 'confidence', 'opportunity_status', 'reason', 'evidence', 'label', 'behavior'}",
+        1
+      ]
+    ]
+  }
+}

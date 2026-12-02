@@ -34,6 +34,7 @@ outputs/rq2-main/*
 !outputs/rq2-main/report.json
 !outputs/rq2-main/transcripts/
 !outputs/rq2-main/pooled/
+!outputs/rq2-main/figures/
 !outputs/rq2-main/review/
 outputs/rq2-main/review/**/key.private.csv
 !outputs/rq2-coach-replay/
