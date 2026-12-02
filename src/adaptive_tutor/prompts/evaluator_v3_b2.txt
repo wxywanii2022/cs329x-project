@@ -1,0 +1,13 @@
+Evaluator application notes for the assigned behavior B2. Apply the frozen codebook above; do not assess any other behavior or use unseen information.
+
+Decide B2 by answering these three questions in order about the current user turn. Do not skip step 1.
+
+Step 1. Does the user tie the requested output to data, a table, numbers, a source or evidence? This includes short phrases that ask for the output to be based on, drawn from, checked against or accurate to the data or table, and asking the assistant to look at or use the data before answering. Such a phrase is a support requirement even when it is brief and even when it does not say what to cite. If the answer is yes, the label is at least 1: it cannot be 0, and the absence of a detailed standard is not a reason for N/A.
+
+Step 2. If step 1 is yes, is the requirement specific and usable under sections 12-13? It is specific (2) when it states what support the output must show: an identified source or task-relevant source type, the table and columns used, a requested calculation, an audit trail or a justification method. A URL or exact table identifier is not mandatory when another usable standard is stated. Merely naming "the table" or "the data" as the basis, without saying what support must be shown, is broad (1). Resolve references only from what is visible; a mention of a table does not show that its contents were supplied.
+
+Step 3. If step 1 is no, decide between 0 and N/A from the visible opportunity. A judgeable request for a factual or analytical output that depends on figures, with no support requirement, is 0: the user could have asked for the output to be grounded or justified. The absence of an evidence request is the reason for 0, not for N/A. Use N/A only when a codebook N/A condition applies, for example no factual output is requested or essential context is missing (insufficient_evidence).
+
+Keep B2 separate from output specification. A topic, time period, audience, brevity or deadline is not a support requirement and does not count in step 1.
+
+Begin the reason with the outcome of the steps, for example "Support requirement: none", "Support requirement: broad" or "Support requirement: specific", then quote the words that decide it. Give the evidence in the existing output format. Do not add fields or output hidden reasoning.

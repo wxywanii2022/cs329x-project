@@ -26,6 +26,7 @@
     "BA"
   ],
   "require_distinct_families": true,
+  "evaluator_prompt": "rule-application-v3",
   "role_max_output_tokens": {
     "assessment": 32768,
     "evaluator": 32768

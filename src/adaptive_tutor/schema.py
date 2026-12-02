@@ -101,11 +101,14 @@ class ExperimentConfig:
     # Per-role default output cap, overriding budget.max_output_tokens (e.g. the frozen
     # RQ1 assessor needs 32768 for thinking). Coaching keeps its own token budget.
     role_max_output_tokens: dict = field(default_factory=dict)
+    # Evaluator system prompt variant (adaptive_tutor.evaluation.EVALUATOR_PROMPTS); pilots used "codebook".
+    evaluator_prompt: str = "codebook"
 
     @classmethod
     def parse(cls, value: dict) -> ExperimentConfig:
         keys(value, {"seed", "profiles", "pairs", "replicates", "orientations", "models"},
-             {"budget", "mode", "split", "require_distinct_families", "rubric_version", "role_max_output_tokens"})
+             {"budget", "mode", "split", "require_distinct_families", "rubric_version", "role_max_output_tokens",
+              "evaluator_prompt"})
         integer(value["seed"], "seed")
         integer(value["replicates"], "replicates", 1)
         for name in ("profiles", "pairs", "orientations"):
@@ -132,6 +135,8 @@ class ExperimentConfig:
                     "Research mode forbids mock roles")
             require(all("REPLACE" not in m.model_id and "REPLACE" not in m.family for m in models.values()),
                     "Replace example model IDs and family names before a research run")
+        require(value.get("evaluator_prompt", "codebook") in {"codebook", "rule-application-v3"},
+                "Unknown evaluator prompt")
         caps = value.get("role_max_output_tokens", {})
         require(isinstance(caps, dict), "role_max_output_tokens must be an object")
         keys(caps, set(), set(ROLES) - {"coach"})

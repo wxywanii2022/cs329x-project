@@ -303,6 +303,7 @@ class ExperimentRunner:
         try:
             scores, _ = score_record(self.gateway, packet, call_id=f"score/{blind_id}",
                                      session_id=self._session("evaluator", blind_id),
+                                     prompt_variant=self.config.evaluator_prompt,
                                      block_id=None, branch_id=None, phase="evaluation")
             result = {"status": "complete", "blind_record_id": blind_id,
                       "rubric_version": packet["rubric_version"], **scores}

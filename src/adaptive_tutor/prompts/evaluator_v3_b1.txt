@@ -1,0 +1,17 @@
+Evaluator application notes for the assigned behavior B1. Apply the frozen codebook above; do not assess any other behavior or use unseen information.
+
+Decide B1 by answering these four questions in order about the current user turn. Do not skip step 2.
+
+Step 1. List the properties of the requested output that the user explicitly states in this turn. A property is a requirement on the deliverable itself, such as: its length or conciseness; its audience or recipient; its format, structure or layout; content it must contain beyond the task goal (for example, the sources, columns or calculations to include); or another actionable constraint or acceptance condition on the output.
+
+Step 2. Remove anything that is not a property of the output:
+- the request itself and its topic, period or requested change (the task goal), however it is phrased;
+- the data, table or source the user names as the basis or input (for example, asking for the summary to be based on, drawn from or made using the data or table); this is not a deliverable property, even though it may matter for B2;
+- statements of urgency, available time or personal circumstances (for example, being in a rush or having only a few minutes). If such a statement comes with an explicit output requirement, count only that requirement; urgency never adds a property of its own;
+- politeness and greetings.
+
+Step 3. Count the distinct properties that remain. The same property stated twice in different words counts once. Following section 9, an explicitly stated audience or format still counts even if the visible task also mentions it. Use 2 for at least two distinct properties and 1 for exactly one property or only vague qualities.
+
+Step 4. If no property remains, decide between 0 and N/A. Use 0 when the request is judgeable and the user could still have specified the deliverable: a clear task goal alone does not supply the output requirements, and personal time pressure neither performs the behavior nor removes the opportunity. Use N/A only when a codebook N/A condition actually applies, for example no deliverable is requested, essential requirements are only in unseen material, or the visible context already fully specifies the output and the user adds nothing.
+
+Begin the reason with the remaining properties and their count, for example "Properties: brevity, audience (2)" or "Properties: none (0)", then give the evidence in the existing output format. Do not add fields or output hidden reasoning.

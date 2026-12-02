@@ -15,7 +15,8 @@ be run, inspected in a model run, or used to tune anything before then.
 - Task assistant `scripted-table-v2`; learner view v2 (goal only); exercise bank
   `exercises.json`; profiles `profiles.json`; codebook v0.2 with contract
   `decision-point-v2`; evaluator prompt `evaluator-rule-application-v3`
-  (`configs/rq2-evaluator-dev/prompt-v3`, B1/B2 notes appended to the codebook; B3/B4 unchanged).
+  (`configs/rq2-evaluator-dev/prompt-v3`, B1/B2 notes appended to the codebook; B3/B4 unchanged),
+  selected by `"evaluator_prompt": "rule-application-v3"` in the main config.
 - All of `src/adaptive_tutor/**` (the runner records implementation hashes in each run's
   `frozen_inputs.json`), `scripts/rq2_pilot.sbatch`, `scripts/rq2_pooled_analysis.py`.
 
@@ -118,7 +119,7 @@ Evaluator prompt development and independent validation (2026-12-01). On the 80 
 
 Independent validation: 80 new decision points from pilot 3 (20 per behavior, same stratification as the calibration packet), excluding every excerpt in the calibration packet and any repeat (`scripts/rq2_validation_packet.py`, `outputs/rq2-pilot-3/review/validation-v1/`). The pilot 3 auto-packet was not used because 53 of its 80 items repeated calibration items. A and B labeled independently (agreement before adjudication 67/80, kappa 0.771; B4 0.468). A third person decided the 13 disagreements, all in A's favor, so the reference equals A's labels; the judge supplied labels, confidence and codebook sections but no written reasons. v3, unchanged, was run four times on these items (`outputs/rq2-evaluator-validation-v3/summary/report.md`): r0 overall kappa 0.758 (B1 0.516, B2 0.605, B3 0.903, B4 0.812), false-missed 0/50; r1 0.759; r2 0.790; r3 0.685 with B1 0.365. Three of four runs pass; every run has 0/50 false-missed, and labels still differ across runs on 13/20 B1 and 12/20 B2 items. Sensitivity: on the 67 items where A and B agreed, kappa is 0.749-0.813; with B's labels as the reference, 0.606-0.693. The original evaluator on the same items has overall kappa 0.567 (B1 -0.143).
 
-Decision (2026-12-01, by the coordinator): the gate is judged on r0, the run with the recorded seeds, which was fixed before the validation results were seen. It passes, so the evaluator-calibration gate is satisfied with prompt v3. All four validation runs are reported alongside it, together with the run-to-run instability of B1/B2. Before freezing, the main-run evaluator must use the v3 prompt (the simulator still composes the original prompt), and that change is added to the frozen inputs in section 1.
+Decision (2026-12-01, by the coordinator): the gate is judged on r0, the run with the recorded seeds, which was fixed before the validation results were seen. It passes, so the evaluator-calibration gate is satisfied with prompt v3. All four validation runs are reported alongside it, together with the run-to-run instability of B1/B2. The simulator now takes the evaluator prompt from the config (`evaluator_prompt`: "codebook", the default and what the pilots used, or "rule-application-v3"); `configs/rq2-main/main.draft.json` sets "rule-application-v3". The B1/B2 notes are copied byte-for-byte into `src/adaptive_tutor/prompts/evaluator_v3_b1.txt` and `evaluator_v3_b2.txt`, so they are covered by the run's implementation hashes, and `tests/test_rq2_evaluator_runtime_prompt.py` checks that the composed prompts match the validated ones (SHA-256 from the validation manifest) and that B3/B4 and the assessor keep the original prompt.
 
 For comparison, the assessor reached κ 0.87 and 2/52 false-missed on RQ1 Main 2.
 
