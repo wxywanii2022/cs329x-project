@@ -55,7 +55,7 @@ class EvaluatorRuntimePromptTest(unittest.TestCase):
 
     def test_config_default_main_config_and_unknown_variant(self):
         self.assertEqual(config().evaluator_prompt, "codebook")
-        self.assertEqual(read_json(ROOT / "configs/rq2-main/main.draft.json")["evaluator_prompt"], "rule-application-v3")
+        self.assertEqual(read_json(ROOT / "configs/rq2-main/main.json")["evaluator_prompt"], "rule-application-v3")
         self.assertEqual(read_json(ROOT / "configs/rq2-pilot/pilot.json").get("evaluator_prompt", "codebook"), "codebook")
         with self.assertRaises(ValidationError):
             config(evaluator_prompt="v4")

@@ -1,14 +1,13 @@
-# RQ2 main experiment: preregistration draft
+# RQ2 main experiment: preregistration
 
-**Status: draft (2026-11-23). Not frozen.** Freeze only after the gates in section 6
-pass. To freeze: write `outputs/rq2-main/preregistration.json` with the SHA-256 of
-every file listed in section 1 (the same way `outputs/rq1-v3/preregistration.json` was
-written), before any call on a test-split task. No held-out (`split: "test"`) task may
-be run, inspected in a model run, or used to tune anything before then.
+**Status: frozen (2026-12-01).** The SHA-256 of every file listed in section 1 is recorded in
+`outputs/rq2-main/preregistration.json`, written before any call on a test-split task. No
+held-out (`split: "test"`) task was run, inspected in a model run, or used to tune anything
+before then. Changes after this point are deviations and are reported as such.
 
 ## 1. What is frozen
 
-- Config `configs/rq2-main/main.draft.json` (renamed `main.json` at freeze): seed 329,
+- Config `configs/rq2-main/main.json` (renamed from `main.draft.json` at freeze): seed 329,
   research mode, the same pinned models and decoding as the pilot.
 - Roles: assessor = frozen v2 Qwen3.8-27B-FP8 (RQ1 Main 2); learner = Gemma 4 31B
   (`learner_v2`); coach = Ministral 3 14B (`coach_v2`); evaluator = gpt-oss-20b.
@@ -119,7 +118,7 @@ Evaluator prompt development and independent validation (2026-12-01). On the 80 
 
 Independent validation: 80 new decision points from pilot 3 (20 per behavior, same stratification as the calibration packet), excluding every excerpt in the calibration packet and any repeat (`scripts/rq2_validation_packet.py`, `outputs/rq2-pilot-3/review/validation-v1/`). The pilot 3 auto-packet was not used because 53 of its 80 items repeated calibration items. A and B labeled independently (agreement before adjudication 67/80, kappa 0.771; B4 0.468). A third person decided the 13 disagreements, all in A's favor, so the reference equals A's labels; the judge supplied labels, confidence and codebook sections but no written reasons. v3, unchanged, was run four times on these items (`outputs/rq2-evaluator-validation-v3/summary/report.md`): r0 overall kappa 0.758 (B1 0.516, B2 0.605, B3 0.903, B4 0.812), false-missed 0/50; r1 0.759; r2 0.790; r3 0.685 with B1 0.365. Three of four runs pass; every run has 0/50 false-missed, and labels still differ across runs on 13/20 B1 and 12/20 B2 items. Sensitivity: on the 67 items where A and B agreed, kappa is 0.749-0.813; with B's labels as the reference, 0.606-0.693. The original evaluator on the same items has overall kappa 0.567 (B1 -0.143).
 
-Decision (2026-12-01, by the coordinator): the gate is judged on r0, the run with the recorded seeds, which was fixed before the validation results were seen. It passes, so the evaluator-calibration gate is satisfied with prompt v3. All four validation runs are reported alongside it, together with the run-to-run instability of B1/B2. The simulator now takes the evaluator prompt from the config (`evaluator_prompt`: "codebook", the default and what the pilots used, or "rule-application-v3"); `configs/rq2-main/main.draft.json` sets "rule-application-v3". The B1/B2 notes are copied byte-for-byte into `src/adaptive_tutor/prompts/evaluator_v3_b1.txt` and `evaluator_v3_b2.txt`, so they are covered by the run's implementation hashes, and `tests/test_rq2_evaluator_runtime_prompt.py` checks that the composed prompts match the validated ones (SHA-256 from the validation manifest) and that B3/B4 and the assessor keep the original prompt.
+Decision (2026-12-01, by the coordinator): the gate is judged on r0, the run with the recorded seeds, which was fixed before the validation results were seen. It passes, so the evaluator-calibration gate is satisfied with prompt v3. All four validation runs are reported alongside it, together with the run-to-run instability of B1/B2. The simulator now takes the evaluator prompt from the config (`evaluator_prompt`: "codebook", the default and what the pilots used, or "rule-application-v3"); `configs/rq2-main/main.json` (then `main.draft.json`) sets "rule-application-v3". The B1/B2 notes are copied byte-for-byte into `src/adaptive_tutor/prompts/evaluator_v3_b1.txt` and `evaluator_v3_b2.txt`, so they are covered by the run's implementation hashes, and `tests/test_rq2_evaluator_runtime_prompt.py` checks that the composed prompts match the validated ones (SHA-256 from the validation manifest) and that B3/B4 and the assessor keep the original prompt.
 
 For comparison, the assessor reached κ 0.87 and 2/52 false-missed on RQ1 Main 2.
 
@@ -138,7 +137,16 @@ For comparison, the assessor reached κ 0.87 and 2/52 false-missed on RQ1 Main 2
 
 ## 8. Compute
 
-At pilot 1's pace the 192 blocks take about 9–10 hours on one 4×L40S node, limited by
-the assessor. Run `RUNS=outputs/rq2-main sbatch --time=16:00:00 scripts/rq2_pilot.sbatch
-configs/rq2-main/main.json`. The partition limit is 2 days, and resume covers
-interruptions.
+At the pilots' pace the 192 blocks take about 9–10 hours on one node with four 48 GB GPUs,
+limited by the assessor. The run uses Stanford SC (jag partition, 4× RTX 6000 Ada 48 GB, the
+same GPU memory as the L40S the job script was written for) with the pilot 3 job flags:
+
+```bash
+mkdir -p outputs/logs && sbatch --account=nlp --partition=jag-hi --gres=gpu:rtx6000ada:4 --mem=128G --time=16:00:00 --export=ALL,RUNS=outputs/rq2-main,SCRATCH_DIR=/nlp/scr/yuantian,ASSESSOR_HUB=/nlp/scr/yuantian/hf/hub,MODEL_HUB=/nlp/scr/yuantian/hf/hub scripts/rq2_pilot.sbatch configs/rq2-main/main.json
+```
+
+The partition (jag-hi or jag-standard) and time limit are operational choices, not part of the
+design. The job first runs a smoke block (the config's first profile and pair: novice_a,
+heldout_01, AB, one replicate) and the fixture checks; the smoke block is a gate on the
+software only and is not part of the analysis, which reads `outputs/rq2-main/shards/`. A run
+stopped by the time limit resumes from its journals when the same command is resubmitted.
