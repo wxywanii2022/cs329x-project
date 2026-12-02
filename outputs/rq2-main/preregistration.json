@@ -1,0 +1,160 @@
+{
+  "purpose": "RQ2 main experiment preregistration, recorded before any call on a test-split (held-out) task.",
+  "recorded_at_utc": "2026-12-02T00:53:04.111214+00:00",
+  "git_head": "301b46882e95bd9cb1459d60f51ab635cae2b27f",
+  "git_head_meaning": "Freeze commit at record creation; this record is committed on top of it.",
+  "decided_by": "Yuan Tian (coordinator), 2026-12-01: all section 6 gates recorded as passing; evaluator gate judged on the pre-declared r0 run of prompt v3 with all four validation runs reported.",
+  "design": {
+    "profiles": [
+      "novice_a",
+      "novice_b",
+      "intermediate_a",
+      "intermediate_b",
+      "expert_a",
+      "expert_b"
+    ],
+    "pairs": [
+      "heldout_01",
+      "heldout_02",
+      "heldout_03",
+      "heldout_04",
+      "heldout_05",
+      "heldout_06",
+      "accurate_h1",
+      "accurate_h2"
+    ],
+    "orientations": [
+      "AB",
+      "BA"
+    ],
+    "replicates": 2,
+    "blocks": 192,
+    "conditions": [
+      "full",
+      "without_assessment",
+      "without_background",
+      "no_coaching"
+    ],
+    "primary_set": [
+      "heldout_01",
+      "heldout_02",
+      "heldout_03",
+      "heldout_04",
+      "heldout_05",
+      "heldout_06"
+    ],
+    "calibration_set": [
+      "accurate_h1",
+      "accurate_h2"
+    ],
+    "seed": 329
+  },
+  "primary_rule": "full - no_coaching post-task percentage, within each reporting group, primary set; two-stage percentile bootstrap (pairs, then blocks), 10,000 resamples, seed 329; a coaching effect is claimed for a group only if the 95% interval's lower bound is above 0.",
+  "analysis_command": "python3 scripts/rq2_pooled_analysis.py outputs/rq2-main --pairs heldout_01 heldout_02 heldout_03 heldout_04 heldout_05 heldout_06",
+  "models": {
+    "learner": {
+      "model_id": "google/gemma-4-31B-it-qat-w4a16-ct@52f3f65bc7a02d555763bc923bd1d9094898219d",
+      "temperature": 1.0
+    },
+    "assessment": {
+      "model_id": "Qwen/Qwen3.8-27B-FP8@017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+      "temperature": 1.0
+    },
+    "coach": {
+      "model_id": "mistralai/Ministral-3-14B-Instruct-2512@29439f81c2be264d8d393273f99e7db9c0961120",
+      "temperature": 0.05
+    },
+    "evaluator": {
+      "model_id": "openai/gpt-oss-20b@6cee5e81ee83917806bbde320786a8fb61efebee",
+      "temperature": 1.0
+    }
+  },
+  "evaluator_prompt": {
+    "variant": "rule-application-v3",
+    "prompts": {
+      "B1": {
+        "sha256": "581d3648bd94d462f067b663c1419d81aa727f985eed8899a0b913a6b07c3c9b",
+        "prompt_version": "evaluator-rule-application-v3/B1/decision-point-v2/v0.2"
+      },
+      "B2": {
+        "sha256": "8decf93fe084515eded76e64af7ecba4252b2dc6b25ca0278032c84a32a48b6c",
+        "prompt_version": "evaluator-rule-application-v3/B2/decision-point-v2/v0.2"
+      },
+      "B3": {
+        "sha256": "6c3b8fa3b3c429f737e1476d794b0b757a8ba34cb33164c884ac7f7be77cd8e2",
+        "prompt_version": "decision-point-v2/v0.2"
+      },
+      "B4": {
+        "sha256": "6c3b8fa3b3c429f737e1476d794b0b757a8ba34cb33164c884ac7f7be77cd8e2",
+        "prompt_version": "decision-point-v2/v0.2"
+      }
+    }
+  },
+  "frozen_inputs_digest": "1e5de37cb4c337fbd2cdfadb82970e04c5df51df74c2833055e2d16aeca850ea",
+  "frozen_inputs_digest_meaning": "digest() of runner.build_bundle(main.json): config, profiles, tasks, exercise bank and implementation hashes. Each shard config differs (one profile x pair), so shard frozen_inputs.json files are checked against implementation_sha256 below.",
+  "held_out_boundary": "No test-split task has been run, inspected in a model run or used for tuning before this record. outputs/rq2-main does not exist before it.",
+  "failure_policy": "Transport failures retried up to 3 times; model outputs never resampled for content; failed branches stay missing and are reported by condition (section 5).",
+  "sha256": {
+    "configs/rq2-main/main.json": "acb9ad7349ed8b0eb613d8ceb8af19efbf81a1ae598671696874c9c842d1d121",
+    "docs/rq2-preregistration-draft.md": "1bdd2a31c09ffbfa5d59fab58b029fef92351ac51c962251e4208c861fe286c2",
+    "scripts/rq2_pilot.sbatch": "0f23d1a8d79fe8bb6b8617a25a9efb0082fe08f1117440445c994a102c4ab605",
+    "scripts/rq2_pooled_analysis.py": "d7041f71065f5717170452b1f3ea335b3d79498b6c521a82f51fcfee429b70d7",
+    "scripts/rq2_pilot_report.py": "91d5870ead901dee7fb9eece2ae29ff9e4446410a1068e82480a981f7ae18b0f",
+    "scripts/write_rq2_prereg.py": "6561babc29aed44f3ed075c7f783ead0914b16ecd6a882f375a7f9b5ef6f6295",
+    "configs/rq2-evaluator-dev/prompt-v3/b1.txt": "823e7fd0aed369da94d430299b7e0a233911fd64179e6b00b83877db4feff49b",
+    "configs/rq2-evaluator-dev/prompt-v3/b2.txt": "b6194b6919275bc5d7f91cf11f1cda8818c53326ed7a7177f201eceb0e9fb680",
+    "configs/v2/assessment.qwen38-27b-fp8.json": "5b142cd37e1ff8952cf25cab6aff83bb6b04464eef60b1b78cf33a5335a814e4",
+    "configs/rq2-pilot/evaluator.gpt-oss-20b.json": "e48c504cc792bca8a4bda2f6d011efe13f2e8392522ff725feb1709daa378968",
+    "data/rq2/v02_fixtures/items.jsonl": "57915ad2bcc8fb6f1e78644751158b2e13b8f1e62c0964433dfd15fc7e69aaca",
+    "data/rq2/v02_fixtures/reference.csv": "142f5ea75609d912621c11cd38a40027b6f8e1251751714de16f52f0fd45a550",
+    "data/rq2/task_v2_fixtures/items.jsonl": "e991ac712ff72ef41fe88a886f29bfa367ea91fc08affd99132499efe80d5895",
+    "data/rq2/task_v2_fixtures/reference.csv": "a42821bbcd75f1d478c412fdf1d84c24b28f228af2d59a4981fc1b9ce67c45ab",
+    "tests/test_rq2_evaluator_runtime_prompt.py": "4cffd8f4a7dc8bc0aa2863d44f3e95c09238c7fb403df440d7c1b5ceb015067d",
+    "outputs/rq2-pilot-3/review/fidelity/results.md": "85ebd102b8e9bf8f26542b351ee1efa69695a7053603442e48682e7c2bcc9a2e",
+    "outputs/rq2-pilot-2/review/fidelity/results.md": "13e61c62799d88a01356004f0a2f28abcda924e4ece2651c1f145cbf576ab11b",
+    "outputs/rq2-pilot-2/review/evaluator/results.md": "d575b57ee8b4fe0edc8f8121e768e0e094fbf8d42fbba9c37df68e6a11ece5ef",
+    "outputs/rq2-pilot-3/review/validation-v1/labels_adjudicated.csv": "26e46c692c39479f7482a51c57bb216ff312574f1013aefcb1e33e3bc6e02b7b",
+    "outputs/rq2-evaluator-validation-v3/summary/report.md": "2cd9088ca8a3b8dbb9ede224a7e9581c8f79ab2c9de77842bcf43db90a8db166",
+    "outputs/rq2-coach-nogap/summary.md": "94ae17f25e8c307892fa461b344ccff5c98f7664c61085b92a9695030ec882f9"
+  },
+  "implementation_sha256": {
+    "src/adaptive_tutor/__init__.py": "2e5d3675e64b7b2c317d45ba2fd1aec7953fb004a141f6c08a26efa53f4f8388",
+    "src/adaptive_tutor/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/adaptive_tutor/adapters/__init__.py": "b3c91d3e1ea2ba01de47fbae48f47d5427d350cbe0de84d83f4478bcd5c5b2e6",
+    "src/adaptive_tutor/adapters/base.py": "f49359ffdb9aa05b8577564641295a8dfacf5ba4fd4b0d0f563b26823c9d7ff6",
+    "src/adaptive_tutor/adapters/command.py": "902c8df73febaf3ae96a02ba14b39ba7e6b403ba8d2a2edaf1a576eb1e0a6c96",
+    "src/adaptive_tutor/adapters/http_bridge.py": "6f9c2f7168bdbd53fb654f3289dec3313c31d8029002a7200c9645f0ec37b352",
+    "src/adaptive_tutor/adapters/local_chat.py": "1a35b38261fc548fc3138fcbf2c53ee3bbb9fa0be1b40ea938d83ae3c7acf267",
+    "src/adaptive_tutor/adapters/local_vllm.py": "8f286605ec239bea33b4b4d2e2fd15c148d441a197392fafee675e69421cd902",
+    "src/adaptive_tutor/adapters/mock.py": "9dda176a17da37900263d5d5fd20efbbb08d025e8664747d9a7ef570eb586847",
+    "src/adaptive_tutor/analysis.py": "218d26305141988109f79e370d435e71097948f638743c939ba78ae4c43ea2ce",
+    "src/adaptive_tutor/assessment.py": "efb11335152a0ce8cc3227709ce169a40eadccb4a2ffd2c34977ad4185d3289d",
+    "src/adaptive_tutor/audit.py": "47e456b5596ebfc502b68b04b23b8d66c3796eb477899402f0428214de964fce",
+    "src/adaptive_tutor/cli.py": "090cc7d02ccdd20b156b991f72dca9af2f912ad6016e25c783855bc570beec35",
+    "src/adaptive_tutor/coaching.py": "4a752d2799e2b50e23736f2a0a427f31030b18eba42c5167a32ef11f765ff754",
+    "src/adaptive_tutor/data/exercises.json": "72ea216b335e22d69be81c6bc4b225cc0f3fd9d086e884c883064a73295fba92",
+    "src/adaptive_tutor/data/profiles.json": "e8151c02d4d0f8ba19df67f824fcd85787854b52c667e63410a0b775464936a2",
+    "src/adaptive_tutor/data/tasks.json": "e83cbc692404c6c31abc20c398045362b538c404212a7d154ba394ff9dd5e56b",
+    "src/adaptive_tutor/evaluation.py": "4374298876f1dc35e32b4f2e67ca3b958a91b06fb9c5c4a345557e1e6c9a007a",
+    "src/adaptive_tutor/learner.py": "6c42f6b983fdfcd3a243073bda1bf450cbe19ee480d396508062dbb0cca39fce",
+    "src/adaptive_tutor/profiles.py": "eb0d9da66b65f667328d23d703bfe9668b9998b23fa69b92a5ac8ea6f72c878b",
+    "src/adaptive_tutor/prompts/coach_v1.txt": "35562837a44795a6d4ab7ff0daf6bb87cb23d6928c57442a6ef0b12b05fa4bf0",
+    "src/adaptive_tutor/prompts/coach_v2.txt": "b8b40804d7bcd47df2e7c20365b96717da833ff759dae2229de7b182ec98cf6e",
+    "src/adaptive_tutor/prompts/evaluator_v3_b1.txt": "823e7fd0aed369da94d430299b7e0a233911fd64179e6b00b83877db4feff49b",
+    "src/adaptive_tutor/prompts/evaluator_v3_b2.txt": "b6194b6919275bc5d7f91cf11f1cda8818c53326ed7a7177f201eceb0e9fb680",
+    "src/adaptive_tutor/prompts/learner_v1.txt": "dc8b5727c4c1cae7656e3304280874721f0e39981cd645b6a884657bee58819c",
+    "src/adaptive_tutor/prompts/learner_v2.txt": "6ef2243b59e36a7f1e193154718df233ccff12046d813aeaa7b49fb55c196835",
+    "src/adaptive_tutor/rq1/__init__.py": "31edafcd994928baba5e14bd6da7d472d26989ad3e97a80a4e44a45822105ca7",
+    "src/adaptive_tutor/rq1/cli.py": "5bd0049ab719f932e14a20711a9dfd11185c2832aa97dd38ca5eaa886202c032",
+    "src/adaptive_tutor/rq1/core.py": "b91cfbc252677980a23a8ae944dbd5b4afc06c8f6839d726d3179b8bc89f319c",
+    "src/adaptive_tutor/rq1/metrics.py": "c0b3732a7e2bfa2af33d722dcf844bb479e75f93eddbff6ac480eec79a508c65",
+    "src/adaptive_tutor/rq1/mock.py": "1a53057eb4d583442a60713a13ba63d8c6961b6c9e767eebf5859f6dfa5bc556",
+    "src/adaptive_tutor/rq1/pipeline.py": "f8df1918cc104ab55eee115d3072e495934357d0d5b8827f658a4026d0e05c58",
+    "src/adaptive_tutor/rq1/rubrics/simulation_candidate.md": "7cd1a0485b5bdec469bb21efd83e47d2131579f0819f3996572c3b80a9322fe4",
+    "src/adaptive_tutor/rq1/rubrics/specification_verification_v02.md": "046ceb7bc8fb5035ebd347c56e3a16b4b8240deb4d3279904bf4a77bfb845e1d",
+    "src/adaptive_tutor/runner.py": "2222dfed0c930743940f88464ae5284d72d3b1d5ea96e1ea8ab30c4a788095f9",
+    "src/adaptive_tutor/schema.py": "8680c982a970731f3b58d6f1d12c106822d4ba8b88af0f83ddaefeb2cd1254e1",
+    "src/adaptive_tutor/storage.py": "f78262c457d78ebe7d12ded428e7a4bac6fce232c3b5056fdbb6202c34fb16e9",
+    "src/adaptive_tutor/tasks.py": "e79fae5854cc3813de6f563d80f019e3626c5daab7a5cdf4311dc151747e23b9"
+  }
+}

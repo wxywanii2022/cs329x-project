@@ -26,6 +26,16 @@ outputs/rq2-pilot*/*
 !outputs/rq2-pilot*/pooled/
 !outputs/rq2-pilot*/review/
 outputs/rq2-pilot*/review/**/key.private.csv
+# RQ2 main run: same policy as the pilots, plus the preregistration record.
+!outputs/rq2-main/
+outputs/rq2-main/*
+!outputs/rq2-main/preregistration.json
+!outputs/rq2-main/report.md
+!outputs/rq2-main/report.json
+!outputs/rq2-main/transcripts/
+!outputs/rq2-main/pooled/
+!outputs/rq2-main/review/
+outputs/rq2-main/review/**/key.private.csv
 !outputs/rq2-coach-replay/
 outputs/rq2-coach-replay/trace-coach.jsonl
 !outputs/rq2-coach-nogap/
