@@ -1,0 +1,14 @@
+item_id,behavior,A_label,B_label,final_label,confidence,codebook_sections
+V001,B2,2,1,2,high,§12–13
+V004,B2,2,1,2,medium,§12–13
+V018,B4,2,1,2,high,"§18, §21"
+V019,B1,1,0,1,high,§8–10
+V030,B4,2,1,2,high,"§18, §21"
+V031,B4,2,N/A,2,low,"§17–18, §21"
+V035,B1,2,0,2,medium,§8–10
+V036,B4,2,1,2,high,§18
+V048,B3,2,0,2,medium,§14–16
+V049,B4,2,N/A,2,high,§17–18
+V059,B4,2,N/A,2,high,§17–18
+V060,B4,2,1,2,high,"§18, §21"
+V075,B2,2,1,2,medium,§12–13

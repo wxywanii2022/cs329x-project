@@ -88,16 +88,19 @@ def replicate_seed(seed, call_id, replicate):
     return int(digest(key)[:8], 16)
 
 
-def prepare(runs, output, reference, variant="candidate", replicate=0, notes_dir=cand.NOTES, version=cand.VERSION):
+def prepare(runs, output, reference, variant="candidate", replicate=0, notes_dir=cand.NOTES, version=cand.VERSION,
+            review=None, baseline_path=ROOT / BASELINE):
     require(not output.exists(), "Output already exists; refusing to overwrite")
     require(variant in {"candidate", "baseline"} and replicate >= 0, "Bad variant or replicate")
     require(not (variant == "baseline" and replicate == 0), "Baseline replicate 0 is the original pilot run")
-    review = runs / "review/evaluator"
+    review = review or runs / "review/evaluator"
     keys = calib.unique_rows(review / "key.private.csv")
     refs = calib.unique_rows(reference)
     items = {r["item_id"]: r for r in map(json.loads, (review / "items.jsonl").read_text(encoding="utf-8").splitlines())}
-    baseline = calib.unique_rows(ROOT / BASELINE)
-    require(keys.keys() == refs.keys() == items.keys() == baseline.keys(), "Item sets differ")
+    # Without a baseline file (e.g. a new validation sample) the baseline is the recorded journal outcome.
+    baseline = calib.unique_rows(baseline_path) if baseline_path else None
+    require(keys.keys() == refs.keys() == items.keys() and (baseline is None or baseline.keys() == keys.keys()),
+            "Item sets differ")
     outcomes, requests, rows, sources = {}, {}, [], {}
     for item_id, key in keys.items():
         run = (runs / "shards" / key["shard"]).resolve()
@@ -114,7 +117,12 @@ def prepare(runs, output, reference, variant="candidate", replicate=0, notes_dir
         require(all(items[item_id][k] == v for k, v in payload.items() if k != "rubric_version"),
                 "Sampled excerpt differs from the recorded prefix")
         outcome = calib.decision_outcome(outcomes[run], blind, behavior)
-        require(outcome["status"] == baseline[item_id]["status"], "Baseline status differs from journal")
+        journal_label = calib.label_text(outcome["annotation"]) if outcome["status"] == "complete" else ""
+        if baseline is not None:
+            require(outcome["status"] == baseline[item_id]["status"], "Baseline status differs from journal")
+            baseline_label = baseline[item_id]["label"]
+        else:
+            baseline_label = journal_label
         if call_id in requests[run]:
             original, origin = requests[run][call_id], "journal"
             require(original["payload"] == payload and digest(original) == outcome["request_hash"],
@@ -133,7 +141,7 @@ def prepare(runs, output, reference, variant="candidate", replicate=0, notes_dir
                 "Request changed more than the declared prompt/seed")
         rows.append({"item_id": item_id, "behavior": behavior, "shard": key["shard"], "call_id": call_id,
                      "origin": origin, "baseline_status": outcome["status"],
-                     "baseline_label": baseline[item_id]["label"], "reference_label": refs[item_id]["label"],
+                     "baseline_label": baseline_label, "reference_label": refs[item_id]["label"],
                      "original_request_hash": digest(original), "request_hash": digest(new),
                      "context_bytes": len(canonical(new).encode("utf-8")), "request": new})
     budget = read_json(ROOT / "configs/rq2-pilot/pilot.json")["budget"]["max_context_bytes"]
@@ -145,7 +153,7 @@ def prepare(runs, output, reference, variant="candidate", replicate=0, notes_dir
     prompts = {b: cand.candidate_prompt(b, notes_dir, version) if variant == "candidate" else (cand.rubric_prompt("v0.2", CONTRACT), CONTRACT + "/v0.2")
                for b in BEHAVIORS}
     require(all(sent[b] == prompts[b] for b in sent), "Sent prompts differ from the declared variant")
-    for path in (reference, review / "key.private.csv", review / "items.jsonl", ROOT / BASELINE,
+    for path in (reference, review / "key.private.csv", review / "items.jsonl", *([baseline_path] if baseline_path else []),
                  ROOT / "configs/rq2-pilot/pilot.json", notes_dir / "b1.txt", notes_dir / "b2.txt", Path(__file__), Path(cand.__file__),
                  Path(calib.__file__), ROOT / "src/adaptive_tutor/rq1/core.py",
                  ROOT / "src/adaptive_tutor/adapters/local_chat.py",
@@ -154,7 +162,7 @@ def prepare(runs, output, reference, variant="candidate", replicate=0, notes_dir
     manifest = {
         "candidate_version": version if variant == "candidate" else "baseline (frozen v0.2 prompt)",
         "variant": variant, "replicate": replicate, "contract": CONTRACT, "status": "prepared",
-        "reference": rel(reference), "baseline": BASELINE,
+        "reference": rel(reference), "baseline": rel(baseline_path) if baseline_path else "journal outcomes (original evaluator)",
         "model": model, "model_spec": read_json(runs / "shards" / rows[0]["shard"] / "config.json")["models"]["evaluator"],
         "limits": rows[0]["request"]["limits"], "server_context_tokens": SERVER_CONTEXT,
         "prompts": {b: {"prompt_version": v, "sha256": hashlib.sha256(t.encode()).hexdigest()} for b, (t, v) in prompts.items()},
@@ -422,6 +430,9 @@ def main():
     p.add_argument("--replicate", type=int, default=0, help="0 = recorded seeds; k > 0 = alternative seed set k")
     p.add_argument("--notes", type=Path, default=cand.NOTES, help="candidate notes directory (b1.txt, b2.txt)")
     p.add_argument("--version", default=cand.VERSION, help="candidate version name")
+    p.add_argument("--review", type=Path, help="review folder with key.private.csv and items.jsonl (default <runs>/review/evaluator)")
+    p.add_argument("--journal-baseline", action="store_true",
+                   help="use the recorded journal labels as the baseline instead of the calibration-v3 predictions")
     v = sub.add_parser("replicates")
     v.add_argument("--output", type=Path, required=True)
     v.add_argument("--baseline", type=Path, nargs="+", required=True)
@@ -435,7 +446,8 @@ def main():
     if args.command == "prepare":
         if args.output.exists():
             parser.error("Output already exists; refusing to overwrite")
-        m = prepare(args.runs, args.output, args.reference, args.variant, args.replicate, args.notes.resolve(), args.version)
+        m = prepare(args.runs, args.output, args.reference, args.variant, args.replicate, args.notes.resolve(), args.version,
+                    args.review, None if args.journal_baseline else ROOT / BASELINE)
         print(f"prepared {len(m['items'])} requests {m['counts']} -> {args.output}")
     elif args.command == "run":
         run(args.output, args.workers)
