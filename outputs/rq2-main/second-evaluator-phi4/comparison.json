@@ -1,0 +1,1522 @@
+{
+  "agreement": {
+    "B1": {
+      "cohen_kappa": 0.5232590921905835,
+      "confusion": [
+        [
+          20,
+          1,
+          0,
+          10
+        ],
+        [
+          16,
+          66,
+          1,
+          14
+        ],
+        [
+          3,
+          9,
+          35,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 20,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.1360544217687075,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 178,
+      "non_missed_reference_count": 147,
+      "raw_agreement": 0.6797752808988764
+    },
+    "B2": {
+      "cohen_kappa": 0.7138412072810247,
+      "confusion": [
+        [
+          74,
+          1,
+          0,
+          0
+        ],
+        [
+          25,
+          52,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          21,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 25,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.24271844660194175,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 178,
+      "non_missed_reference_count": 103,
+      "raw_agreement": 0.8258426966292135
+    },
+    "B3": {
+      "cohen_kappa": 0.7561922155005135,
+      "confusion": [
+        [
+          83,
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          69,
+          1
+        ],
+        [
+          16,
+          0,
+          0,
+          2
+        ]
+      ],
+      "false_missed_count": 18,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.2,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 178,
+      "non_missed_reference_count": 90,
+      "raw_agreement": 0.8651685393258427
+    },
+    "B4": {
+      "cohen_kappa": 0.7379784102060843,
+      "confusion": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          33,
+          2,
+          0
+        ],
+        [
+          1,
+          12,
+          126,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_missed_count": 3,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.017045454545454544,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 178,
+      "non_missed_reference_count": 176,
+      "raw_agreement": 0.898876404494382
+    },
+    "overall": {
+      "cohen_kappa": 0.7334162807308588,
+      "confusion": [
+        [
+          178,
+          3,
+          3,
+          12
+        ],
+        [
+          42,
+          151,
+          5,
+          14
+        ],
+        [
+          6,
+          24,
+          251,
+          3
+        ],
+        [
+          18,
+          0,
+          0,
+          2
+        ]
+      ],
+      "false_missed_count": 66,
+      "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+      "false_missed_rate": 0.12790697674418605,
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "N/A"
+      ],
+      "n": 712,
+      "non_missed_reference_count": 516,
+      "raw_agreement": 0.8174157303370787
+    }
+  },
+  "agreement_by_phase": {
+    "post": {
+      "B1": {
+        "cohen_kappa": 0.5253251943899425,
+        "confusion": [
+          [
+            17,
+            0,
+            0,
+            8
+          ],
+          [
+            13,
+            50,
+            1,
+            12
+          ],
+          [
+            3,
+            7,
+            29,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "false_missed_count": 17,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.1452991452991453,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 142,
+        "non_missed_reference_count": 117,
+        "raw_agreement": 0.676056338028169
+      },
+      "B2": {
+        "cohen_kappa": 0.7349025974025974,
+        "confusion": [
+          [
+            63,
+            1,
+            0,
+            0
+          ],
+          [
+            19,
+            35,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            21,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "false_missed_count": 19,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.24358974358974358,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 142,
+        "non_missed_reference_count": 78,
+        "raw_agreement": 0.8380281690140845
+      },
+      "B3": {
+        "cohen_kappa": 0.784059397083818,
+        "confusion": [
+          [
+            67,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            56,
+            1
+          ],
+          [
+            12,
+            0,
+            0,
+            2
+          ]
+        ],
+        "false_missed_count": 12,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.16901408450704225,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 142,
+        "non_missed_reference_count": 71,
+        "raw_agreement": 0.8802816901408451
+      },
+      "B4": {
+        "cohen_kappa": 0.7207129686539645,
+        "confusion": [
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            27,
+            1,
+            0
+          ],
+          [
+            1,
+            11,
+            98,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "false_missed_count": 3,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.02142857142857143,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 142,
+        "non_missed_reference_count": 140,
+        "raw_agreement": 0.8873239436619719
+      },
+      "overall": {
+        "cohen_kappa": 0.7372040279415769,
+        "confusion": [
+          [
+            148,
+            2,
+            2,
+            10
+          ],
+          [
+            33,
+            112,
+            3,
+            12
+          ],
+          [
+            4,
+            20,
+            204,
+            2
+          ],
+          [
+            14,
+            0,
+            0,
+            2
+          ]
+        ],
+        "false_missed_count": 51,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.12561576354679804,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 568,
+        "non_missed_reference_count": 406,
+        "raw_agreement": 0.8204225352112676
+      }
+    },
+    "pre": {
+      "B1": {
+        "cohen_kappa": 0.5092936802973977,
+        "confusion": [
+          [
+            3,
+            1,
+            0,
+            2
+          ],
+          [
+            3,
+            16,
+            0,
+            2
+          ],
+          [
+            0,
+            2,
+            6,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "false_missed_count": 3,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.1,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 36,
+        "non_missed_reference_count": 30,
+        "raw_agreement": 0.6944444444444444
+      },
+      "B2": {
+        "cohen_kappa": 0.5739644970414202,
+        "confusion": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            17,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "false_missed_count": 6,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.24,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 36,
+        "non_missed_reference_count": 25,
+        "raw_agreement": 0.7777777777777778
+      },
+      "B3": {
+        "cohen_kappa": 0.6460674157303371,
+        "confusion": [
+          [
+            16,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            13,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0
+          ]
+        ],
+        "false_missed_count": 6,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.3157894736842105,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 36,
+        "non_missed_reference_count": 19,
+        "raw_agreement": 0.8055555555555556
+      },
+      "B4": {
+        "cohen_kappa": 0.8226600985221674,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            28,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "false_missed_count": 0,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.0,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 36,
+        "non_missed_reference_count": 36,
+        "raw_agreement": 0.9444444444444444
+      },
+      "overall": {
+        "cohen_kappa": 0.7160163403296239,
+        "confusion": [
+          [
+            30,
+            1,
+            1,
+            2
+          ],
+          [
+            9,
+            39,
+            2,
+            2
+          ],
+          [
+            2,
+            4,
+            47,
+            1
+          ],
+          [
+            4,
+            0,
+            0,
+            0
+          ]
+        ],
+        "false_missed_count": 15,
+        "false_missed_definition": "candidate=0 among paired successful items with reference in {1,2,N/A}",
+        "false_missed_rate": 0.13636363636363635,
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "N/A"
+        ],
+        "n": 144,
+        "non_missed_reference_count": 110,
+        "raw_agreement": 0.8055555555555556
+      }
+    }
+  },
+  "blocks": 36,
+  "blocks_detail": [
+    {
+      "block_id": "58e4dc30eed3ac8f",
+      "group": "expert",
+      "original": {
+        "full": 100.0,
+        "no_coaching": 50.0,
+        "pre": 25.0,
+        "without_assessment": 50.0,
+        "without_background": 87.5
+      },
+      "pair": "heldout_01",
+      "second": {
+        "full": 100.0,
+        "no_coaching": 33.333333333333336,
+        "pre": 37.5,
+        "without_assessment": 37.5,
+        "without_background": 100.0
+      }
+    },
+    {
+      "block_id": "3ff6708996d0bc5e",
+      "group": "expert",
+      "original": {
+        "full": 62.5,
+        "no_coaching": null,
+        "pre": 50.0,
+        "without_assessment": 33.333333333333336,
+        "without_background": 75.0
+      },
+      "pair": "heldout_02",
+      "second": {
+        "full": 50.0,
+        "no_coaching": 50.0,
+        "pre": 37.5,
+        "without_assessment": 33.333333333333336,
+        "without_background": 100.0
+      }
+    },
+    {
+      "block_id": "068bc699d8a13cb0",
+      "group": "expert",
+      "original": {
+        "full": 100.0,
+        "no_coaching": 62.5,
+        "pre": 62.5,
+        "without_assessment": 75.0,
+        "without_background": 62.5
+      },
+      "pair": "heldout_03",
+      "second": {
+        "full": 100.0,
+        "no_coaching": 83.33333333333333,
+        "pre": 62.5,
+        "without_assessment": 83.33333333333333,
+        "without_background": 62.5
+      }
+    },
+    {
+      "block_id": "160155b407e2b8cc",
+      "group": "expert",
+      "original": {
+        "full": 75.0,
+        "no_coaching": 50.0,
+        "pre": 37.5,
+        "without_assessment": 83.33333333333333,
+        "without_background": 75.0
+      },
+      "pair": "heldout_04",
+      "second": {
+        "full": 83.33333333333333,
+        "no_coaching": 50.0,
+        "pre": 50.0,
+        "without_assessment": 62.5,
+        "without_background": 62.5
+      }
+    },
+    {
+      "block_id": "05f139fbe7dc488e",
+      "group": "expert",
+      "original": {
+        "full": 100.0,
+        "no_coaching": 62.5,
+        "pre": 62.5,
+        "without_assessment": 37.5,
+        "without_background": 62.5
+      },
+      "pair": "heldout_05",
+      "second": {
+        "full": 100.0,
+        "no_coaching": 62.5,
+        "pre": 62.5,
+        "without_assessment": 37.5,
+        "without_background": 50.0
+      }
+    },
+    {
+      "block_id": "31339ec1cd2d990c",
+      "group": "expert",
+      "original": {
+        "full": 100.0,
+        "no_coaching": 75.0,
+        "pre": 37.5,
+        "without_assessment": 75.0,
+        "without_background": 100.0
+      },
+      "pair": "heldout_06",
+      "second": {
+        "full": 100.0,
+        "no_coaching": 62.5,
+        "pre": 37.5,
+        "without_assessment": 83.33333333333333,
+        "without_background": 100.0
+      }
+    },
+    {
+      "block_id": "49e8de5da59a051c",
+      "group": "expert",
+      "original": {
+        "full": 50.0,
+        "no_coaching": 50.0,
+        "pre": 62.5,
+        "without_assessment": 66.66666666666667,
+        "without_background": 50.0
+      },
+      "pair": "heldout_01",
+      "second": {
+        "full": 83.33333333333333,
+        "no_coaching": 50.0,
+        "pre": 25.0,
+        "without_assessment": 37.5,
+        "without_background": 37.5
+      }
+    },
+    {
+      "block_id": "3660fd7d4b30a72f",
+      "group": "expert",
+      "original": {
+        "full": 75.0,
+        "no_coaching": 75.0,
+        "pre": 62.5,
+        "without_assessment": 62.5,
+        "without_background": 75.0
+      },
+      "pair": "heldout_02",
+      "second": {
+        "full": 75.0,
+        "no_coaching": 75.0,
+        "pre": 62.5,
+        "without_assessment": 62.5,
+        "without_background": 75.0
+      }
+    },
+    {
+      "block_id": "811177f50e98974c",
+      "group": "expert",
+      "original": {
+        "full": 75.0,
+        "no_coaching": 75.0,
+        "pre": 75.0,
+        "without_assessment": 50.0,
+        "without_background": 100.0
+      },
+      "pair": "heldout_03",
+      "second": {
+        "full": 50.0,
+        "no_coaching": 50.0,
+        "pre": 50.0,
+        "without_assessment": 37.5,
+        "without_background": 100.0
+      }
+    },
+    {
+      "block_id": "bc293759d04c841e",
+      "group": "expert",
+      "original": {
+        "full": 37.5,
+        "no_coaching": 62.5,
+        "pre": 75.0,
+        "without_assessment": 62.5,
+        "without_background": 50.0
+      },
+      "pair": "heldout_04",
+      "second": {
+        "full": 37.5,
+        "no_coaching": 83.33333333333333,
+        "pre": 62.5,
+        "without_assessment": 83.33333333333333,
+        "without_background": 37.5
+      }
+    },
+    {
+      "block_id": "fcb2e289fe89243e",
+      "group": "expert",
+      "original": {
+        "full": 100.0,
+        "no_coaching": 87.5,
+        "pre": 50.0,
+        "without_assessment": 100.0,
+        "without_background": 100.0
+      },
+      "pair": "heldout_05",
+      "second": {
+        "full": 87.5,
+        "no_coaching": 87.5,
+        "pre": 75.0,
+        "without_assessment": 100.0,
+        "without_background": 100.0
+      }
+    },
+    {
+      "block_id": "4270c9e1c4fb09d0",
+      "group": "expert",
+      "original": {
+        "full": 100.0,
+        "no_coaching": 62.5,
+        "pre": 62.5,
+        "without_assessment": 62.5,
+        "without_background": 100.0
+      },
+      "pair": "heldout_06",
+      "second": {
+        "full": 100.0,
+        "no_coaching": 62.5,
+        "pre": 62.5,
+        "without_assessment": 50.0,
+        "without_background": 100.0
+      }
+    },
+    {
+      "block_id": "2c37e0cc16c28663",
+      "group": "intermediate",
+      "original": {
+        "full": 37.5,
+        "no_coaching": 50.0,
+        "pre": 50.0,
+        "without_assessment": 62.5,
+        "without_background": 37.5
+      },
+      "pair": "heldout_01",
+      "second": {
+        "full": 50.0,
+        "no_coaching": 37.5,
+        "pre": 37.5,
+        "without_assessment": 62.5,
+        "without_background": 37.5
+      }
+    },
+    {
+      "block_id": "3c59f15ba52d2a5d",
+      "group": "intermediate",
+      "original": {
+        "full": 25.0,
+        "no_coaching": 37.5,
+        "pre": 37.5,
+        "without_assessment": 37.5,
+        "without_background": 37.5
+      },
+      "pair": "heldout_02",
+      "second": {
+        "full": 12.5,
+        "no_coaching": 25.0,
+        "pre": 37.5,
+        "without_assessment": 25.0,
+        "without_background": 0.0
+      }
+    },
+    {
+      "block_id": "5dd63f5592ade606",
+      "group": "intermediate",
+      "original": {
+        "full": 37.5,
+        "no_coaching": 37.5,
+        "pre": 66.66666666666667,
+        "without_assessment": 50.0,
+        "without_background": 50.0
+      },
+      "pair": "heldout_03",
+      "second": {
+        "full": 37.5,
+        "no_coaching": 37.5,
+        "pre": 37.5,
+        "without_assessment": 37.5,
+        "without_background": 37.5
+      }
+    },
+    {
+      "block_id": "8701ccd89d185913",
+      "group": "intermediate",
+      "original": {
+        "full": 75.0,
+        "no_coaching": 75.0,
+        "pre": 75.0,
+        "without_assessment": 37.5,
+        "without_background": 25.0
+      },
+      "pair": "heldout_04",
+      "second": {
+        "full": 62.5,
+        "no_coaching": 62.5,
+        "pre": 75.0,
+        "without_assessment": 37.5,
+        "without_background": 62.5
+      }
+    },
+    {
+      "block_id": "3b8117884df0aaf7",
+      "group": "intermediate",
+      "original": {
+        "full": 66.66666666666667,
+        "no_coaching": 50.0,
+        "pre": 66.66666666666667,
+        "without_assessment": 66.66666666666667,
+        "without_background": 50.0
+      },
+      "pair": "heldout_05",
+      "second": {
+        "full": 37.5,
+        "no_coaching": 37.5,
+        "pre": 50.0,
+        "without_assessment": 50.0,
+        "without_background": 50.0
+      }
+    },
+    {
+      "block_id": "9eb6cb6d049f3c04",
+      "group": "intermediate",
+      "original": {
+        "full": 50.0,
+        "no_coaching": 37.5,
+        "pre": 62.5,
+        "without_assessment": 37.5,
+        "without_background": 66.66666666666667
+      },
+      "pair": "heldout_06",
+      "second": {
+        "full": 37.5,
+        "no_coaching": 37.5,
+        "pre": 37.5,
+        "without_assessment": 25.0,
+        "without_background": 37.5
+      }
+    },
+    {
+      "block_id": "99f731cea4ed5b67",
+      "group": "intermediate",
+      "original": {
+        "full": 37.5,
+        "no_coaching": 62.5,
+        "pre": 87.5,
+        "without_assessment": 62.5,
+        "without_background": 100.0
+      },
+      "pair": "heldout_01",
+      "second": {
+        "full": 37.5,
+        "no_coaching": 62.5,
+        "pre": 75.0,
+        "without_assessment": 62.5,
+        "without_background": 100.0
+      }
+    },
+    {
+      "block_id": "71698af8562ab24c",
+      "group": "intermediate",
+      "original": {
+        "full": 37.5,
+        "no_coaching": 87.5,
+        "pre": 75.0,
+        "without_assessment": 62.5,
+        "without_background": 62.5
+      },
+      "pair": "heldout_02",
+      "second": {
+        "full": 37.5,
+        "no_coaching": 62.5,
+        "pre": 75.0,
+        "without_assessment": 62.5,
+        "without_background": 62.5
+      }
+    },
+    {
+      "block_id": "a752d104f821046f",
+      "group": "intermediate",
+      "original": {
+        "full": 75.0,
+        "no_coaching": 75.0,
+        "pre": 62.5,
+        "without_assessment": 62.5,
+        "without_background": 100.0
+      },
+      "pair": "heldout_03",
+      "second": {
+        "full": 75.0,
+        "no_coaching": 75.0,
+        "pre": 75.0,
+        "without_assessment": 62.5,
+        "without_background": 100.0
+      }
+    },
+    {
+      "block_id": "bb2ab7bb73134fe4",
+      "group": "intermediate",
+      "original": {
+        "full": 83.33333333333333,
+        "no_coaching": 62.5,
+        "pre": 62.5,
+        "without_assessment": 25.0,
+        "without_background": 75.0
+      },
+      "pair": "heldout_04",
+      "second": {
+        "full": 50.0,
+        "no_coaching": 62.5,
+        "pre": 62.5,
+        "without_assessment": 12.5,
+        "without_background": 75.0
+      }
+    },
+    {
+      "block_id": "b3c37a90bc7b91a6",
+      "group": "intermediate",
+      "original": {
+        "full": 37.5,
+        "no_coaching": 66.66666666666667,
+        "pre": 50.0,
+        "without_assessment": 100.0,
+        "without_background": 62.5
+      },
+      "pair": "heldout_05",
+      "second": {
+        "full": 37.5,
+        "no_coaching": 50.0,
+        "pre": 50.0,
+        "without_assessment": 100.0,
+        "without_background": 62.5
+      }
+    },
+    {
+      "block_id": "82746b8d28e2cc67",
+      "group": "intermediate",
+      "original": {
+        "full": 75.0,
+        "no_coaching": 87.5,
+        "pre": 75.0,
+        "without_assessment": 75.0,
+        "without_background": 75.0
+      },
+      "pair": "heldout_06",
+      "second": {
+        "full": 75.0,
+        "no_coaching": 75.0,
+        "pre": 75.0,
+        "without_assessment": 62.5,
+        "without_background": 75.0
+      }
+    },
+    {
+      "block_id": "4f33a24198efa775",
+      "group": "novice",
+      "original": {
+        "full": 62.5,
+        "no_coaching": 37.5,
+        "pre": 62.5,
+        "without_assessment": 50.0,
+        "without_background": 62.5
+      },
+      "pair": "heldout_01",
+      "second": {
+        "full": 25.0,
+        "no_coaching": 37.5,
+        "pre": 62.5,
+        "without_assessment": 66.66666666666667,
+        "without_background": 37.5
+      }
+    },
+    {
+      "block_id": "37f7a50d5e983ec3",
+      "group": "novice",
+      "original": {
+        "full": 12.5,
+        "no_coaching": 50.0,
+        "pre": 66.66666666666667,
+        "without_assessment": 37.5,
+        "without_background": 62.5
+      },
+      "pair": "heldout_02",
+      "second": {
+        "full": 12.5,
+        "no_coaching": 25.0,
+        "pre": 37.5,
+        "without_assessment": 25.0,
+        "without_background": 62.5
+      }
+    },
+    {
+      "block_id": "aeed54463ebeb91f",
+      "group": "novice",
+      "original": {
+        "full": 62.5,
+        "no_coaching": 50.0,
+        "pre": 62.5,
+        "without_assessment": 50.0,
+        "without_background": 37.5
+      },
+      "pair": "heldout_03",
+      "second": {
+        "full": 50.0,
+        "no_coaching": 37.5,
+        "pre": 50.0,
+        "without_assessment": 33.333333333333336,
+        "without_background": 37.5
+      }
+    },
+    {
+      "block_id": "2693604352b2e3fb",
+      "group": "novice",
+      "original": {
+        "full": 75.0,
+        "no_coaching": 25.0,
+        "pre": 37.5,
+        "without_assessment": 25.0,
+        "without_background": 50.0
+      },
+      "pair": "heldout_04",
+      "second": {
+        "full": 75.0,
+        "no_coaching": 25.0,
+        "pre": 37.5,
+        "without_assessment": 33.333333333333336,
+        "without_background": 50.0
+      }
+    },
+    {
+      "block_id": "50315c6152a22895",
+      "group": "novice",
+      "original": {
+        "full": 37.5,
+        "no_coaching": 50.0,
+        "pre": 62.5,
+        "without_assessment": 50.0,
+        "without_background": null
+      },
+      "pair": "heldout_05",
+      "second": {
+        "full": 37.5,
+        "no_coaching": 37.5,
+        "pre": 50.0,
+        "without_assessment": 37.5,
+        "without_background": 37.5
+      }
+    },
+    {
+      "block_id": "2f51fb7a84868d9e",
+      "group": "novice",
+      "original": {
+        "full": 50.0,
+        "no_coaching": 50.0,
+        "pre": 50.0,
+        "without_assessment": 37.5,
+        "without_background": 37.5
+      },
+      "pair": "heldout_06",
+      "second": {
+        "full": 33.333333333333336,
+        "no_coaching": 25.0,
+        "pre": 50.0,
+        "without_assessment": 50.0,
+        "without_background": 33.333333333333336
+      }
+    },
+    {
+      "block_id": "7d5721300a96c649",
+      "group": "novice",
+      "original": {
+        "full": 12.5,
+        "no_coaching": 25.0,
+        "pre": 62.5,
+        "without_assessment": 12.5,
+        "without_background": 25.0
+      },
+      "pair": "heldout_01",
+      "second": {
+        "full": 12.5,
+        "no_coaching": 16.666666666666668,
+        "pre": 66.66666666666667,
+        "without_assessment": 12.5,
+        "without_background": 16.666666666666668
+      }
+    },
+    {
+      "block_id": "6a0a97e8e24825ff",
+      "group": "novice",
+      "original": {
+        "full": 0.0,
+        "no_coaching": 37.5,
+        "pre": 37.5,
+        "without_assessment": 12.5,
+        "without_background": 33.333333333333336
+      },
+      "pair": "heldout_02",
+      "second": {
+        "full": 12.5,
+        "no_coaching": 12.5,
+        "pre": 25.0,
+        "without_assessment": 16.666666666666668,
+        "without_background": 16.666666666666668
+      }
+    },
+    {
+      "block_id": "1f571562218def7a",
+      "group": "novice",
+      "original": {
+        "full": 37.5,
+        "no_coaching": 25.0,
+        "pre": 25.0,
+        "without_assessment": 37.5,
+        "without_background": 37.5
+      },
+      "pair": "heldout_03",
+      "second": {
+        "full": 25.0,
+        "no_coaching": 25.0,
+        "pre": 25.0,
+        "without_assessment": 25.0,
+        "without_background": 25.0
+      }
+    },
+    {
+      "block_id": "5a2d9f3aee643bcd",
+      "group": "novice",
+      "original": {
+        "full": 37.5,
+        "no_coaching": 25.0,
+        "pre": 75.0,
+        "without_assessment": 37.5,
+        "without_background": 50.0
+      },
+      "pair": "heldout_04",
+      "second": {
+        "full": 25.0,
+        "no_coaching": 25.0,
+        "pre": 75.0,
+        "without_assessment": 37.5,
+        "without_background": 25.0
+      }
+    },
+    {
+      "block_id": "df92f1d8bb189a83",
+      "group": "novice",
+      "original": {
+        "full": 25.0,
+        "no_coaching": 37.5,
+        "pre": 50.0,
+        "without_assessment": 87.5,
+        "without_background": 62.5
+      },
+      "pair": "heldout_05",
+      "second": {
+        "full": 25.0,
+        "no_coaching": 25.0,
+        "pre": 37.5,
+        "without_assessment": 62.5,
+        "without_background": 62.5
+      }
+    },
+    {
+      "block_id": "3dee2082e8a78b42",
+      "group": "novice",
+      "original": {
+        "full": 25.0,
+        "no_coaching": 25.0,
+        "pre": 37.5,
+        "without_assessment": 12.5,
+        "without_background": 25.0
+      },
+      "pair": "heldout_06",
+      "second": {
+        "full": 25.0,
+        "no_coaching": 25.0,
+        "pre": 37.5,
+        "without_assessment": 16.666666666666668,
+        "without_background": 25.0
+      }
+    }
+  ],
+  "confusion": {
+    "B1:0->0": 20,
+    "B1:0->1": 1,
+    "B1:0->N/A": 10,
+    "B1:1->0": 16,
+    "B1:1->1": 66,
+    "B1:1->2": 1,
+    "B1:1->N/A": 14,
+    "B1:2->0": 3,
+    "B1:2->1": 9,
+    "B1:2->2": 35,
+    "B1:2->N/A": 2,
+    "B1:N/A->0": 1,
+    "B2:0->0": 74,
+    "B2:0->1": 1,
+    "B2:1->0": 25,
+    "B2:1->1": 52,
+    "B2:1->2": 2,
+    "B2:2->1": 3,
+    "B2:2->2": 21,
+    "B3:0->0": 83,
+    "B3:0->2": 3,
+    "B3:0->N/A": 2,
+    "B3:2->0": 2,
+    "B3:2->2": 69,
+    "B3:2->N/A": 1,
+    "B3:N/A->0": 16,
+    "B3:N/A->N/A": 2,
+    "B4:0->0": 1,
+    "B4:0->1": 1,
+    "B4:1->0": 1,
+    "B4:1->1": 33,
+    "B4:1->2": 2,
+    "B4:2->0": 1,
+    "B4:2->1": 12,
+    "B4:2->2": 126,
+    "B4:N/A->0": 1
+  },
+  "coverage": {
+    "both": 712,
+    "not_run": 0,
+    "original_complete": 712,
+    "second_complete": 720,
+    "second_failed": 0
+  },
+  "failure_stages": {},
+  "items": 720,
+  "primary_contrast": {
+    "all": {
+      "blocks_same_direction": "15/18",
+      "main_run_144_blocks": {
+        "ci95": [
+          5.38,
+          16.3
+        ],
+        "mean": 10.93,
+        "n": 138,
+        "pairs": 6
+      },
+      "original": {
+        "ci95": [
+          -10.23,
+          13.57
+        ],
+        "mean": 3.1,
+        "n": 35,
+        "pairs": 6
+      },
+      "second": {
+        "ci95": [
+          -3.57,
+          14.24
+        ],
+        "mean": 5.24,
+        "n": 35,
+        "pairs": 6
+      },
+      "second_all_scored": {
+        "ci95": [
+          -3.47,
+          14.0
+        ],
+        "mean": 5.09,
+        "n": 36,
+        "pairs": 6
+      },
+      "sign_changed": false
+    },
+    "expert": {
+      "blocks_same_direction": "7/7",
+      "main_run_144_blocks": {
+        "ci95": [
+          6.47,
+          23.87
+        ],
+        "mean": 15.51,
+        "n": 47,
+        "pairs": 6
+      },
+      "original": {
+        "ci95": [
+          3.41,
+          30.68
+        ],
+        "mean": 18.18,
+        "n": 11,
+        "pairs": 6
+      },
+      "second": {
+        "ci95": [
+          -1.89,
+          38.19
+        ],
+        "mean": 19.7,
+        "n": 11,
+        "pairs": 6
+      },
+      "second_all_scored": {
+        "ci95": [
+          -2.08,
+          36.46
+        ],
+        "mean": 18.06,
+        "n": 12,
+        "pairs": 6
+      },
+      "sign_changed": false
+    },
+    "intermediate": {
+      "blocks_same_direction": "4/6",
+      "main_run_144_blocks": {
+        "ci95": [
+          4.17,
+          19.79
+        ],
+        "mean": 12.06,
+        "n": 47,
+        "pairs": 6
+      },
+      "original": {
+        "ci95": [
+          -21.88,
+          5.21
+        ],
+        "mean": -7.64,
+        "n": 12,
+        "pairs": 6
+      },
+      "second": {
+        "ci95": [
+          -13.54,
+          0.0
+        ],
+        "mean": -6.25,
+        "n": 12,
+        "pairs": 6
+      },
+      "second_all_scored": {
+        "ci95": [
+          -13.54,
+          0.0
+        ],
+        "mean": -6.25,
+        "n": 12,
+        "pairs": 6
+      },
+      "sign_changed": false
+    },
+    "novice": {
+      "blocks_same_direction": "4/5",
+      "main_run_144_blocks": {
+        "ci95": [
+          -3.17,
+          13.07
+        ],
+        "mean": 4.83,
+        "n": 44,
+        "pairs": 6
+      },
+      "original": {
+        "ci95": [
+          -18.75,
+          17.71
+        ],
+        "mean": 0.0,
+        "n": 12,
+        "pairs": 6
+      },
+      "second": {
+        "ci95": [
+          -4.86,
+          16.67
+        ],
+        "mean": 3.47,
+        "n": 12,
+        "pairs": 6
+      },
+      "second_all_scored": {
+        "ci95": [
+          -4.86,
+          16.67
+        ],
+        "mean": 3.47,
+        "n": 12,
+        "pairs": 6
+      },
+      "sign_changed": "zero"
+    }
+  },
+  "records": 180
+}

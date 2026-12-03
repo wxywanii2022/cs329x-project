@@ -36,6 +36,11 @@ outputs/rq2-main/*
 !outputs/rq2-main/pooled/
 !outputs/rq2-main/figures/
 !outputs/rq2-main/review/
+!outputs/rq2-main/second-evaluator-phi4/
+outputs/rq2-main/second-evaluator-phi4/*
+!outputs/rq2-main/second-evaluator-phi4/report.md
+!outputs/rq2-main/second-evaluator-phi4/items.csv
+!outputs/rq2-main/second-evaluator-phi4/comparison.json
 outputs/rq2-main/review/**/key.private.csv
 !outputs/rq2-coach-replay/
 outputs/rq2-coach-replay/trace-coach.jsonl

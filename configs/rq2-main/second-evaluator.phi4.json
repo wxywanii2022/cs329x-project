@@ -1,0 +1,51 @@
+{
+  "purpose": "Preregistered second-evaluator audit (docs/rq2-preregistration-draft.md section 7). Rescores a stratified sample of main-run records with a fifth model family; the original evaluator requests (v3 prompt, payload, seed) are reused and only the model, sampling and output cap change.",
+  "sample": {
+    "seed": "rq2-second-evaluator:329",
+    "unit": "one block drawn at random from each primary-pair shard (36 of 144 blocks); every record of a drawn block (pre + four post) is rescored on B1-B4",
+    "pairs": [
+      "heldout_01",
+      "heldout_02",
+      "heldout_03",
+      "heldout_04",
+      "heldout_05",
+      "heldout_06"
+    ]
+  },
+  "server": {
+    "max_model_len": 32768,
+    "chat_template": "configs/rq2-main/phi4-evaluator-chat-template.jinja",
+    "reasoning_parser": "deepseek_r1",
+    "note": "The model's own template always inserts its reasoning-format system prompt and drops any system message, which would remove the evaluator rubric. The replacement template keeps that reasoning-format text verbatim and appends the request's system prompt (the frozen v3 evaluator prompt) after it in the same system turn; user and assistant turns render as in the original template. The generation prompt ends with <think> (the model's responses always open with it): the reasoning-format text in the system turn contains literal <think> ... </think> tokens, so without the prefill vLLM's reasoning parser judged reasoning already finished and enforced the JSON schema from the first token (attempt 1, 2026-12-02: 167/167 outputs were bare JSON with no reasoning, filed under attempt1-template-bug/)."
+  },
+  "output_tokens": "server context minus the request's prompt token count (preflight /tokenize); the main run used 32768 on a 65536 context",
+  "evaluator": {
+    "adapter": "command",
+    "model_id": "microsoft/Phi-4-reasoning-plus@69baf8528e1bcf05f475034d9e5dd32875ed125f",
+    "family": "microsoft-phi-4",
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "adaptive_tutor.adapters.local_chat",
+      "--schema",
+      "annotation",
+      "--thinking",
+      "default",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "50",
+      "--min-p",
+      "0",
+      "--presence-penalty",
+      "0",
+      "--repetition-penalty",
+      "1.0",
+      "--http-timeout",
+      "3300"
+    ],
+    "temperature": 0.8,
+    "supports_seed": true,
+    "timeout_seconds": 3600
+  }
+}
