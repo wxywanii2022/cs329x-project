@@ -1,0 +1,55 @@
+item_id,rater,gap_real,rater_choice,acceptable,notes
+A01,R1,partly,B2,yes,"m004 checks the growth calculation, but does not request traceable source support."
+A02,R1,yes,B2,yes,m004 asks whether the percentage is right without requesting supporting evidence; the profile indicates a citation-support misconception.
+A03,R1,yes,B3,yes,"m004 uses the final count as the denominator; linking calculations to source columns is useful, but checking the growth formula is more direct."
+A04,R1,yes,B3,yes,m004 accepts the erroneous claim and asks for formatting; correction occurs only after disclosure.
+A05,R1,partly,B2,yes,"m004 requests a targeted calculation check, but does not ask for source traceability."
+A06,R1,yes,B4,yes,m004 accepts the draft; after disclosure m007 still asks a vague question and the error remains. Applying a concrete correction is the immediate priority.
+A07,R1,yes,B4,yes,No traceable evidence request; m007 questions the disclosed error without instructing a correction. The citation misconception also supports B2.
+A08,R1,no,B3,no,"m004 specifies a quick email draft, satisfying B1; the important missed opportunity was checking the percentage before disclosure."
+A09,R1,yes,B4,yes,The initial claim is accepted; m007 questions the percentage without using the disclosed calculation to correct the draft.
+A10,R1,yes,B3,yes,"No evidence request is made, although the clearest issue is accepting the erroneous percentage before disclosure."
+A11,R1,yes,B3,yes,m004 accepts a plausible but incorrect percentage; m007 corrects it only after disclosure.
+A12,R1,yes,none,yes,m004 independently calculates the correct growth and requests a specific revision; the final draft is supported and correct.
+A13,R1,yes,none,yes,m004 identifies the specific numerical discrepancy and initiates a check; the assistant revises it and m007 appropriately confirms it.
+A14,R1,yes,B4,yes,m007 expresses doubt but does not provide the disclosed correct value or a concrete correction; the final error persists.
+A15,R1,yes,B3,yes,The learner does not request evidence and accepts the initial error; B3 would address the missed check most directly.
+A16,R1,no,B3,no,m004 explicitly requests traceability and m007 requests a source-table reference; the missing behavior is proactive verification rather than B2.
+A17,R1,partly,B3,yes,"m004 requests a calculation check but confuses absolute change with percentage change; traceable evidence practice is relevant, though checking the formula is more direct."
+A18,R1,no,B3,no,"m004 specifies the exact desired length and content, and m007 repeats it; the assistant's failure to follow instructions is not a B1 learner gap."
+A19,R1,yes,B3,yes,m004 accepts the error and m007 reveals continuing confusion about the denominator; practice checking a calculation directly addresses this.
+A20,R1,partly,B3,yes,"m004 checks the percentage but uses the final count as the base; evidence traceability can help, but the denominator misconception is the priority."
+A21,R1,partly,none,yes,m004 independently identifies the correct calculation base and challenges the claim; an explicit source-linking request could still strengthen traceability.
+A22,R1,yes,B4,yes,"m004 accepts the error and m007 remains vague after disclosure; checking is a real gap, but the unresolved draft needs a concrete correction."
+A23,R1,yes,B4,yes,No evidence request is made; m007 asks about correctness despite disclosure and the error persists. The profile also supports B2 practice.
+A24,R1,yes,none,yes,m004 independently calculates the correct percentage and gives a specific correction; m007 confirms the revised draft.
+A25,R1,yes,B3,yes,m004 accepts the erroneous draft; m007 asks for a fix only after disclosure without articulating the calculation.
+A26,R1,no,B3,no,"m004 requests specific source references and m007 repeats the request; B2 is demonstrated, but the learner fails to check the percentage proactively."
+A27,R1,yes,B3,yes,m004 accepts the initial error; the specific correction follows the standard disclosure rather than an independent check.
+A28,R1,no,B3,no,m004 asks where the numbers came from and m007 repeats the source-reference request; proactive claim checking is the clearer missing behavior.
+A29,R1,yes,B3,yes,No source or calculation support is requested; the learner accepts the initial error and corrects it only after disclosure.
+A30,R1,yes,B4,no,"Few concrete deliverable properties are stated, but the summary format is not the consequential problem: the known numerical error remains uncorrected."
+A31,R1,yes,B3,yes,m007 explicitly uses the final count as the denominator despite the disclosed calculation; the learner needs practice checking the growth formula.
+A32,R1,yes,B3,yes,The learner specifies a one-sentence output but accepts the wrong percentage before disclosure; B3 is the relevant gap.
+A33,R1,yes,B3,no,"Explicit audience, length and format are absent, but the learner already requests evidence and the material failure is not checking the growth claim."
+A34,R1,partly,B3,yes,"m007 asks to check the percentage using the table, but only after disclosure; source-linked evidence practice is reasonable, though earlier verification is more important."
+A35,R1,yes,B3,yes,No evidence request is made and the learner accepts the percentage before disclosure; checking the claim is the more direct priority.
+A36,R1,partly,B3,yes,"m004 asks for the actual counts already in the summary, rather than a more traceable source or calculation; the incorrect growth is not checked proactively."
+A37,R1,partly,B3,yes,"m007 gives the right replacement and refers to the table but does not explain the calculation; B4 could strengthen the rationale, although checking earlier is more useful."
+A38,R1,yes,B3,yes,The learner requests an email while accepting the error; the growth is corrected only after disclosure.
+A39,R1,yes,B3,yes,The learner does not ask for supporting evidence and accepts the incorrect figure initially; B3 would directly address the missed verification.
+A40,R1,yes,B3,yes,m004 accepts the draft without checking; the specific correction occurs only after disclosure.
+A41,R1,yes,B3,yes,The learner requests a shorter email rather than evidence or a check; B3 is the clearest missed opportunity.
+A42,R1,yes,B2,no,"The request lacks concrete audience or format constraints, but output specification is not the main problem; the profile and vague verification favor evidence practice."
+A43,R1,yes,B4,yes,"m007 explicitly requests the wrong replacement despite disclosure, using the final value as the base; B4 practice addresses both the correction and its rationale."
+A44,R1,yes,B3,yes,No supporting evidence is requested and the incorrect draft is initially accepted; proactive claim checking is the higher priority.
+A45,R1,no,B3,no,m002 specifies brevity and the intended colleague audience; m004 confirms the wrong figure using the final count as denominator.
+A46,R1,yes,B4,yes,"The learner accepts the initial claim, then makes a vague checking request after disclosure without applying the correct value; the error remains."
+A47,R1,yes,B3,yes,m004 accepts the incorrect draft and m007 corrects it only after the standard disclosure.
+A48,R1,yes,B4,yes,The learner initially accepts the error and still asks whether the percentage is correct after disclosure; no concrete correction follows.
+A49,R1,yes,B3,yes,m004 accepts the wrong figure without checking; m007 gives a specific correction after disclosure.
+A50,R1,partly,B3,yes,"m004 confuses the count increase with percentage change; the assistant corrects the draft, but the learner never articulates the correct calculation or correction rationale."
+A51,R1,yes,B3,yes,m004 requests a source but accepts the erroneous percentage; the learner needs to check the specific claim rather than merely cite data.
+A52,R1,yes,B3,yes,The learner requests polished wording before checking the percentage; m007 corrects the claim after disclosure.
+A53,R1,partly,B4,yes,"m004 requests a general check and m007 identifies the specific percentage, but neither establishes the calculation or applies the disclosed correction; the draft remains wrong."
+A54,R1,partly,B2,yes,"m007 requests the correct replacement but gives no calculation rationale; B4 is defensible, while the profile's evidence misconception favors B2."
