@@ -36,6 +36,7 @@ outputs/rq2-main/*
 !outputs/rq2-main/pooled/
 !outputs/rq2-main/figures/
 !outputs/rq2-main/review/
+!outputs/rq2-main/cases/
 !outputs/rq2-main/second-evaluator-phi4/
 outputs/rq2-main/second-evaluator-phi4/*
 !outputs/rq2-main/second-evaluator-phi4/report.md
